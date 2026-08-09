@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+pymupdf
+pypdf
+unstructured
+openpyxl
+msoffcrypto-tool
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+chromadb
+langchain-groq
+python-dotenv
+typesense
+langchain-ollama
+langgraph
