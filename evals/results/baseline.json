@@ -1,0 +1,1677 @@
+{
+  "top_k": 5,
+  "retrieval": {
+    "n": 30,
+    "k": 5,
+    "hit_at_1": 0.8333333333333334,
+    "hit_at_k": 0.9666666666666667,
+    "mrr": 0.9,
+    "hit_at_1_count": 25,
+    "hit_at_k_count": 29
+  },
+  "answer": {
+    "token_f1": 0.12682047276656014,
+    "judge_score": 0.9533333333333333,
+    "judge_count": 30
+  },
+  "per_question": [
+    {
+      "id": "q001",
+      "question": "What is a biomaterial?",
+      "gold_answer": "A biomaterial is any material, natural or man-made, that comprises whole or part of a living structure or a biomedical device that performs, augments, or replaces a natural function.",
+      "predicted_answer": "## What is a Biomaterial?\n\nA **biomaterial** is fundamentally defined as any material, whether natural or man-made, that is used to comprise, or is a part of, a living structure or a biomedical device designed to perform, augment, or replace a natural bodily function. Essentially, these materials are engineered to interact with the human body in a specific application.\n\n**Key Characteristics and Scope:**\nBiomaterials draw upon principles from medicine, biology, chemistry, materials science, and engineering. They are utilized to create devices that come into close or direct contact with the body to repair faulty tissues or augment bodily functions.\n\n**Material Classes and Examples:**\nBiomaterials encompass a wide range of substances, including metals (like titanium and stainless steels), ceramics, polymers, glasses, carbons, and composite materials.\n\n*   **Metallic Biomaterials:** These are crucial for load-bearing implants such as hip and knee prostheses, fracture fixation wires, pins, screws, and plates. They are valued for their biocompatibility, corrosion resistance, and ability to remain inside the body long-term without releasing harmful toxins.\n*   **Polymeric Biomaterials:** These are used extensively for cardiovascular devices (e.g., heart valves, vascular grafts), breast implants, and contact lenses. A significant subset includes **biodegradable polymers**, which are vital for applications like sutures, controlled drug delivery, and tissue engineering.\n\n**Critical Requirements:**\nFor any material to be considered suitable for biomedical use, it must satisfy stringent criteria:\n\n1.  **Biocompatibility:** This is the ability of the material to elicit an appropriate host response\u2014meaning it should avoid issues like blood clotting, bacterial colonization, and promote normal healing.\n2.  **Toxicity:** The material must not be toxic unless specifically engineered for that purpose.\n3.  **Mechanical and Performance Requirements:** Materials must possess appropriate physical properties, including mechanical performance, durability, and physical characteristics, based on the forces they are expected to withstand within the body.\n\nIn summary, biomaterials form the foundation of modern medical technology, enabling advancements in patient care through artificial organs, implants, and therapeutic devices.",
+      "contexts": [
+        {
+          "text": "23 October 2023 3\n\u2022 Biomaterials can be metals, ceramics, polymers, glasses, carbons, and\ncomposite materials.\n\u2022 The field of biomaterials uses ideas from medicine, biology, chemistry,\nmaterials science and engineering.\n\u2022 Engineers play a major role in this field, but they have to work closely with\nsynthetic chemists to optimize materials properties and physicians to ensure\nthat the device is useful in clinical applications.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 64,
+          "score": 0.5578792691230774
+        },
+        {
+          "text": "23 October 2023 2\nBIOMATERIALS\nAny material, natural or man-made, that comprises whole or part of a living\nstructure or Biomedical device that performs, augments, or replaces a natural\nfunction.\n\u2022 Biomaterials are used to make devices that would be in close or direct \ncontact with the body to augment or replace faulty materials.\n\u2022 Biomaterials have had a major impact on the contemporary medicine and \npatient care.\n\u2022 Used: artificial skin, artificial blood vessels, total artificial hearts, \npacemakers, dental fillings, wires, plates and pins for bone repair, total \nartificial joint replacements.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 63,
+          "score": 0.5982043743133545
+        },
+        {
+          "text": "Criteria:\n23 October 2023 5\nBiocompatibility:\nBiocompatibility is the ability of a material to perform with an appropriate host response in\na specific application.\n\u201cAppropriate host responses\u201d include lack of blood clotting, resistance to bacterial\ncolonization and normal healing.\nToxicity:\nA biomaterial should not be toxic, unless it is specifically engineered for such\nrequirements.\nMechanical and Performance Requirements:\nBiomaterials and devices have mechanical and performance requirements that originate\nfrom the physical (bulk) properties of the material. There are three categories of such\nrequirements: mechanical performance, mechanical durability and physical properties.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 66,
+          "score": 0.7773435115814209
+        },
+        {
+          "text": "Metallic Biomaterials:\n23 October 2023 6\nMetal : load-bearing implants, such as hip and knee prostheses and fracture\nfixation wires, pins, screws and plates.\n3 Subgroups of Metallic Biomaterials\n\u2022 stainless steels,\n\u2022 the cobalt-based alloys, \n\u2022 titanium metals and alloys \n\u2022 These materials have biocompatibility, appropriate mechanical properties, corrosion \nresistance and reasonable cost. \n\u2022 Useful for binding the fractured bone, do not corrode and do not release harmful toxins \nwhen exposed to body fluids and therefore can be left inside the body for a long period \nof time.\nTypes of \nBiomaterials",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 67,
+          "score": 0.8590188026428223
+        },
+        {
+          "text": "23 October 2023 8\nPolymeric Biomaterials\n\u2022 Used for making cardiovascular devices and for replacement and\naugmentation of various soft tissues.\n\u2022 vascular grafts, heart valves, artificial hearts, breast implants, contact\nlenses etc.\n\u2022 Biodegradable polymers are used for sutures, controlled drug delivery,\ntissue engineering, and facture fixation.\n\u2022 Compared with metals and ceramics, polymers have much lower strengths\nand moduli but they can be deformed to a greater extent before failure.\n\u2022 Polymers are generally not used in biomedical applications that bear loads\n(such as body weight).\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 69,
+          "score": 0.9403499960899353
+        }
+      ],
+      "retrieval_rank": 2,
+      "hit_at_1": false,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.5,
+      "token_f1": 0.14367816091954025,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately defines a biomaterial by emphasizing its role in comprising living structures or biomedical devices to perform functions, and it correctly covers the key aspects of biocompatibility, toxicity, and mechanical requirements, aligning perfectly with the reference answer."
+    },
+    {
+      "id": "q002",
+      "question": "What is biocompatibility?",
+      "gold_answer": "Biocompatibility is the ability of a material to perform with an appropriate host response in a specific application.",
+      "predicted_answer": "## Biocompatibility: Ensuring Safe Interaction with the Body\n\n**Biocompatibility** is fundamentally defined as **the ability of a material to perform with an appropriate host response in a specific application.** In essence, it describes how well a biomaterial interacts with the living system it is placed in.\n\nFor a material to be considered biocompatible, the host response must be favorable. This \"appropriate host response\" specifically includes:\n* **Lack of blood clotting:** Preventing unwanted inflammatory or clotting reactions.\n* **Resistance to bacterial colonization:** Minimizing infection risk.\n* **Normal healing:** Allowing the body to integrate the material without causing chronic damage.\n\nA critical aspect of biocompatibility involves **toxicity**: a biomaterial must not be toxic, unless it is specifically engineered for that purpose.\n\nBiomaterials\u2014materials used to augment, replace, or restore natural functions within the body (e.g., artificial skin, heart valves, dental implants)\u2014must also satisfy strict **mechanical and performance requirements**. These requirements stem from the material's physical properties and include mechanical performance, durability, and physical characteristics.\n\n**Examples and Implications:**\nBiomaterials encompass a wide range of substances, including metals (like titanium alloys used for load-bearing implants), ceramics, polymers, and composites. For instance, metallic biomaterials like stainless steels and titanium are highly valued because they possess biocompatibility, excellent corrosion resistance, and the ability to remain inert within the body fluids. Conversely, polymeric materials are used extensively for soft tissue replacements (e.g., vascular grafts) and can be biodegradable.\n\nThe field of biomaterials requires a multidisciplinary approach, integrating knowledge from medicine, biology, chemistry, and engineering, ensuring that the final device is not only functional but also safe and effective in clinical applications.",
+      "contexts": [
+        {
+          "text": "Criteria:\n23 October 2023 5\nBiocompatibility:\nBiocompatibility is the ability of a material to perform with an appropriate host response in\na specific application.\n\u201cAppropriate host responses\u201d include lack of blood clotting, resistance to bacterial\ncolonization and normal healing.\nToxicity:\nA biomaterial should not be toxic, unless it is specifically engineered for such\nrequirements.\nMechanical and Performance Requirements:\nBiomaterials and devices have mechanical and performance requirements that originate\nfrom the physical (bulk) properties of the material. There are three categories of such\nrequirements: mechanical performance, mechanical durability and physical properties.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 66,
+          "score": 0.5854490995407104
+        },
+        {
+          "text": "23 October 2023 2\nBIOMATERIALS\nAny material, natural or man-made, that comprises whole or part of a living\nstructure or Biomedical device that performs, augments, or replaces a natural\nfunction.\n\u2022 Biomaterials are used to make devices that would be in close or direct \ncontact with the body to augment or replace faulty materials.\n\u2022 Biomaterials have had a major impact on the contemporary medicine and \npatient care.\n\u2022 Used: artificial skin, artificial blood vessels, total artificial hearts, \npacemakers, dental fillings, wires, plates and pins for bone repair, total \nartificial joint replacements.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 63,
+          "score": 1.056140422821045
+        },
+        {
+          "text": "23 October 2023 3\n\u2022 Biomaterials can be metals, ceramics, polymers, glasses, carbons, and\ncomposite materials.\n\u2022 The field of biomaterials uses ideas from medicine, biology, chemistry,\nmaterials science and engineering.\n\u2022 Engineers play a major role in this field, but they have to work closely with\nsynthetic chemists to optimize materials properties and physicians to ensure\nthat the device is useful in clinical applications.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 64,
+          "score": 1.1413670778274536
+        },
+        {
+          "text": "Metallic Biomaterials:\n23 October 2023 6\nMetal : load-bearing implants, such as hip and knee prostheses and fracture\nfixation wires, pins, screws and plates.\n3 Subgroups of Metallic Biomaterials\n\u2022 stainless steels,\n\u2022 the cobalt-based alloys, \n\u2022 titanium metals and alloys \n\u2022 These materials have biocompatibility, appropriate mechanical properties, corrosion \nresistance and reasonable cost. \n\u2022 Useful for binding the fractured bone, do not corrode and do not release harmful toxins \nwhen exposed to body fluids and therefore can be left inside the body for a long period \nof time.\nTypes of \nBiomaterials",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 67,
+          "score": 1.1927456855773926
+        },
+        {
+          "text": "23 October 2023 8\nPolymeric Biomaterials\n\u2022 Used for making cardiovascular devices and for replacement and\naugmentation of various soft tissues.\n\u2022 vascular grafts, heart valves, artificial hearts, breast implants, contact\nlenses etc.\n\u2022 Biodegradable polymers are used for sutures, controlled drug delivery,\ntissue engineering, and facture fixation.\n\u2022 Compared with metals and ceramics, polymers have much lower strengths\nand moduli but they can be deformed to a greater extent before failure.\n\u2022 Polymers are generally not used in biomedical applications that bear loads\n(such as body weight).\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 69,
+          "score": 1.2057251930236816
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.127208480565371,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures the core definition of biocompatibility from the reference and expands upon it with relevant details regarding host response, toxicity, mechanical requirements, and examples. It is highly comprehensive."
+    },
+    {
+      "id": "q003",
+      "question": "What are the three subgroups of metallic biomaterials?",
+      "gold_answer": "The three subgroups are stainless steels, cobalt-based alloys, and titanium metals and alloys.",
+      "predicted_answer": "## The Three Subgroups of Metallic Biomaterials\n\nMetallic biomaterials are crucial in medical applications, primarily serving as load-bearing implants for structures like hip and knee prostheses, fracture fixation wires, pins, screws, and plates. These materials are selected because they offer a favorable combination of biocompatibility, appropriate mechanical properties, corrosion resistance, and reasonable cost. The field relies on three primary subgroups of these metallic biomaterials:\n\n1. **Stainless Steels:** These alloys are widely used due to their good balance of strength and corrosion resistance in the physiological environment.\n2. **Cobalt-Based Alloys:** These materials are known for their high strength and excellent mechanical performance, making them suitable for demanding load-bearing applications.\n3. **Titanium Metals and Alloys:** Titanium and its alloys are highly favored due to their exceptional biocompatibility and resistance to corrosion within the body.\n\n**Implications and Context:**\n\nThe selection of these subgroups is governed by stringent criteria: a material must be biocompatible (elicit an appropriate host response, such as normal healing without excessive clotting or bacterial colonization), non-toxic, and possess the necessary mechanical durability and physical properties for the intended function. These materials are designed to remain inert within the body fluids, preventing the release of harmful toxins over long periods.\n\nIn essence, these three groups represent the foundational metallic choices in implantology, each offering specific advantages regarding strength, corrosion resistance, and biological acceptance for use in orthopedic and other medical devices.",
+      "contexts": [
+        {
+          "text": "Metallic Biomaterials:\n23 October 2023 6\nMetal : load-bearing implants, such as hip and knee prostheses and fracture\nfixation wires, pins, screws and plates.\n3 Subgroups of Metallic Biomaterials\n\u2022 stainless steels,\n\u2022 the cobalt-based alloys, \n\u2022 titanium metals and alloys \n\u2022 These materials have biocompatibility, appropriate mechanical properties, corrosion \nresistance and reasonable cost. \n\u2022 Useful for binding the fractured bone, do not corrode and do not release harmful toxins \nwhen exposed to body fluids and therefore can be left inside the body for a long period \nof time.\nTypes of \nBiomaterials",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 67,
+          "score": 0.832062840461731
+        },
+        {
+          "text": "23 October 2023 3\n\u2022 Biomaterials can be metals, ceramics, polymers, glasses, carbons, and\ncomposite materials.\n\u2022 The field of biomaterials uses ideas from medicine, biology, chemistry,\nmaterials science and engineering.\n\u2022 Engineers play a major role in this field, but they have to work closely with\nsynthetic chemists to optimize materials properties and physicians to ensure\nthat the device is useful in clinical applications.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 64,
+          "score": 0.9905000925064087
+        },
+        {
+          "text": "Module 3: \nModern Engineering Materials\nCrystal structure, Structure of materials, Metallic glasses, Liquid\nCrystals, Shape memory alloy and Biomaterials, Properties of materials,\nTransforming materials, Structure and transformation of materials,\nComposite materials and smart materials, Engineering applications of\nmaterials.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 0,
+          "file_type": "pdf",
+          "chunk_id": 62,
+          "score": 1.0880380868911743
+        },
+        {
+          "text": "23 October 2023 2\nBIOMATERIALS\nAny material, natural or man-made, that comprises whole or part of a living\nstructure or Biomedical device that performs, augments, or replaces a natural\nfunction.\n\u2022 Biomaterials are used to make devices that would be in close or direct \ncontact with the body to augment or replace faulty materials.\n\u2022 Biomaterials have had a major impact on the contemporary medicine and \npatient care.\n\u2022 Used: artificial skin, artificial blood vessels, total artificial hearts, \npacemakers, dental fillings, wires, plates and pins for bone repair, total \nartificial joint replacements.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 63,
+          "score": 1.171097755432129
+        },
+        {
+          "text": "Criteria:\n23 October 2023 5\nBiocompatibility:\nBiocompatibility is the ability of a material to perform with an appropriate host response in\na specific application.\n\u201cAppropriate host responses\u201d include lack of blood clotting, resistance to bacterial\ncolonization and normal healing.\nToxicity:\nA biomaterial should not be toxic, unless it is specifically engineered for such\nrequirements.\nMechanical and Performance Requirements:\nBiomaterials and devices have mechanical and performance requirements that originate\nfrom the physical (bulk) properties of the material. There are three categories of such\nrequirements: mechanical performance, mechanical durability and physical properties.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 66,
+          "score": 1.2267675399780273
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.11336032388663966,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately lists the three subgroups mentioned in the reference answer."
+    },
+    {
+      "id": "q004",
+      "question": "What are the major drawbacks of ceramics and glasses as implants?",
+      "gold_answer": "Ceramics and glasses are brittle, have poor tensile properties, and fail at low stress when loaded in tension or bending.",
+      "predicted_answer": "## Major Drawbacks of Ceramics and Glasses as Implants\n\nCeramics and glasses are valuable biomaterials used in various medical implants, such as hip replacements, dental fixtures, and heart valves (examples include alumina, zirconia, and bioglass). While they possess excellent resistance to corrosion\u2014a significant advantage over some metals\u2014they present specific mechanical limitations that pose major drawbacks for load-bearing applications.\n\nThe **primary drawback** of ceramics and glasses is their **brittleness and poor tensile properties**. This means they are susceptible to catastrophic failure when subjected to tension or bending forces, especially under physiological loading. Unlike ductile materials like metals, ceramics and glasses fail at relatively low stress levels when loaded in these directions.\n\n**Implications:**\nThis brittleness limits their use in applications requiring significant mechanical strength and flexibility, particularly where the implant must withstand complex, dynamic stresses encountered in the body. If not properly engineered or used in composite forms, there is a risk of fracture over time within the physiological environment.\n\nAlthough they do not suffer from corrosion, other degradation mechanisms can occur when exposed to the physiological environment. Therefore, while their chemical stability is high, their mechanical limitations necessitate careful material selection and design considerations for successful long-term implantation.",
+      "contexts": [
+        {
+          "text": "23 October 2023 7\nCeramic and Glass Biomaterials\n\u2022 Used as components of hip implants, dental implants, middle ear implants, \nand heart valves. \n\u2022 biomedical applications: alumina, zirconia, bioglass, tricalcium phosphate. \n\u2022 Although they do not undergo corrosion, ceramics and glasses are \nsusceptible to other forms of degradation when exposed to the \nphysiological environment.\n\u2022 The major drawbacks to the use of ceramics and glasses as implants are \ntheir brittleness and poor tensile properties.\n\u2022 Ceramics and glasses fail at low stress when loaded in tension or bending.\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 6,
+          "file_type": "pdf",
+          "chunk_id": 68,
+          "score": 0.46297889947891235
+        },
+        {
+          "text": "23 October 2023 8\nPolymeric Biomaterials\n\u2022 Used for making cardiovascular devices and for replacement and\naugmentation of various soft tissues.\n\u2022 vascular grafts, heart valves, artificial hearts, breast implants, contact\nlenses etc.\n\u2022 Biodegradable polymers are used for sutures, controlled drug delivery,\ntissue engineering, and facture fixation.\n\u2022 Compared with metals and ceramics, polymers have much lower strengths\nand moduli but they can be deformed to a greater extent before failure.\n\u2022 Polymers are generally not used in biomedical applications that bear loads\n(such as body weight).\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 69,
+          "score": 1.1027017831802368
+        },
+        {
+          "text": "23 October 2023 3\n\u2022 Biomaterials can be metals, ceramics, polymers, glasses, carbons, and\ncomposite materials.\n\u2022 The field of biomaterials uses ideas from medicine, biology, chemistry,\nmaterials science and engineering.\n\u2022 Engineers play a major role in this field, but they have to work closely with\nsynthetic chemists to optimize materials properties and physicians to ensure\nthat the device is useful in clinical applications.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 64,
+          "score": 1.152725338935852
+        },
+        {
+          "text": "Metallic Biomaterials:\n23 October 2023 6\nMetal : load-bearing implants, such as hip and knee prostheses and fracture\nfixation wires, pins, screws and plates.\n3 Subgroups of Metallic Biomaterials\n\u2022 stainless steels,\n\u2022 the cobalt-based alloys, \n\u2022 titanium metals and alloys \n\u2022 These materials have biocompatibility, appropriate mechanical properties, corrosion \nresistance and reasonable cost. \n\u2022 Useful for binding the fractured bone, do not corrode and do not release harmful toxins \nwhen exposed to body fluids and therefore can be left inside the body for a long period \nof time.\nTypes of \nBiomaterials",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 67,
+          "score": 1.164879322052002
+        },
+        {
+          "text": "Criteria:\n23 October 2023 5\nBiocompatibility:\nBiocompatibility is the ability of a material to perform with an appropriate host response in\na specific application.\n\u201cAppropriate host responses\u201d include lack of blood clotting, resistance to bacterial\ncolonization and normal healing.\nToxicity:\nA biomaterial should not be toxic, unless it is specifically engineered for such\nrequirements.\nMechanical and Performance Requirements:\nBiomaterials and devices have mechanical and performance requirements that originate\nfrom the physical (bulk) properties of the material. There are three categories of such\nrequirements: mechanical performance, mechanical durability and physical properties.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 66,
+          "score": 1.2101020812988281
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.16363636363636364,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures the main drawback mentioned in the reference answer (brittleness and poor tensile properties) and expands upon the implications for load-bearing applications."
+    },
+    {
+      "id": "q005",
+      "question": "Which titanium alloy has been used for decades as an implant material?",
+      "gold_answer": "Ti-6Al-4V has been used for decades as an implant material due to its excellent properties.",
+      "predicted_answer": "## Titanium Alloys as Implant Materials: A Decades-Long Standard\n\nTitanium and its alloys have been extensively utilized for decades as biomaterials in dental and orthopaedic applications due to their exceptional suitability for implantation within the human body. These materials are classified as **biologically inert**, meaning they do not elicit adverse reactions from the body, possess excellent corrosion resistance, and are well-tolerated by human tissue.\n\nThe most prominent and widely used titanium alloy for long-term implant applications is **Ti-6Al-4V**. This alloy has been favored for decades because it offers a superior combination of desirable mechanical properties, including adequate strength, bend strength, and fatigue resistance, which are crucial for load-bearing implants. These implants often serve as fixation devices or structural components in orthopaedic surgery.\n\nThe use of these metallic biomaterials is supported by their biocompatibility, corrosion resistance, and the fact that they do not release harmful toxins when exposed to bodily fluids, allowing them to remain safely inside the body for extended periods. This makes titanium alloys ideal for load-bearing implants such as hip and knee prostheses, as well as fracture fixation wires, pins, screws, and plates.\n\nWhile Ti-6Al-4V is dominant, research continues to explore alternatives. For instance, alloys like **Ti-6Al-7Nb** or **Protasul-100** are being investigated as alternatives, particularly in situations where the presence of elements like Vanadium (found in Ti-6Al-4V) is a concern due to potential toxicity. In summary, titanium alloys represent a cornerstone of modern biomedical engineering for creating durable and biocompatible implants.",
+      "contexts": [
+        {
+          "text": "23 October 2023 9\nTitanium and Titanium Alloys\n\u2022 Titanium and some of its alloys are used as biomaterials for dental and\northopaedic application.\n\u2022 These materials are biologically inert biomaterials.\n\u2022 excellent corrosion resistance\n\u2022 they do not produce any adverse reactions and are tolerated well by the\nhuman body.\n\u2022 Titanium and its alloys possess suitable mechanical properties such as\nstrength, bend strength and fatigue resistance.\n\u2022 Ti-6Al-4V alloy has been used for decades as an implant material due to its\nexcellent properties.\n\u2022 Vanadium is a potentially toxic element and as an alternative are the Ti-\n6Al-7Nb alpha-beta alloy, Protasul-100",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 8,
+          "file_type": "pdf",
+          "chunk_id": 70,
+          "score": 0.6447262763977051
+        },
+        {
+          "text": "Metallic Biomaterials:\n23 October 2023 6\nMetal : load-bearing implants, such as hip and knee prostheses and fracture\nfixation wires, pins, screws and plates.\n3 Subgroups of Metallic Biomaterials\n\u2022 stainless steels,\n\u2022 the cobalt-based alloys, \n\u2022 titanium metals and alloys \n\u2022 These materials have biocompatibility, appropriate mechanical properties, corrosion \nresistance and reasonable cost. \n\u2022 Useful for binding the fractured bone, do not corrode and do not release harmful toxins \nwhen exposed to body fluids and therefore can be left inside the body for a long period \nof time.\nTypes of \nBiomaterials",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 67,
+          "score": 0.9206966161727905
+        },
+        {
+          "text": "23 October 2023 7\nCeramic and Glass Biomaterials\n\u2022 Used as components of hip implants, dental implants, middle ear implants, \nand heart valves. \n\u2022 biomedical applications: alumina, zirconia, bioglass, tricalcium phosphate. \n\u2022 Although they do not undergo corrosion, ceramics and glasses are \nsusceptible to other forms of degradation when exposed to the \nphysiological environment.\n\u2022 The major drawbacks to the use of ceramics and glasses as implants are \ntheir brittleness and poor tensile properties.\n\u2022 Ceramics and glasses fail at low stress when loaded in tension or bending.\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 6,
+          "file_type": "pdf",
+          "chunk_id": 68,
+          "score": 1.03770112991333
+        },
+        {
+          "text": "23 October 2023 8\nPolymeric Biomaterials\n\u2022 Used for making cardiovascular devices and for replacement and\naugmentation of various soft tissues.\n\u2022 vascular grafts, heart valves, artificial hearts, breast implants, contact\nlenses etc.\n\u2022 Biodegradable polymers are used for sutures, controlled drug delivery,\ntissue engineering, and facture fixation.\n\u2022 Compared with metals and ceramics, polymers have much lower strengths\nand moduli but they can be deformed to a greater extent before failure.\n\u2022 Polymers are generally not used in biomedical applications that bear loads\n(such as body weight).\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 69,
+          "score": 1.2159556150436401
+        },
+        {
+          "text": "23 October 2023 2\nBIOMATERIALS\nAny material, natural or man-made, that comprises whole or part of a living\nstructure or Biomedical device that performs, augments, or replaces a natural\nfunction.\n\u2022 Biomaterials are used to make devices that would be in close or direct \ncontact with the body to augment or replace faulty materials.\n\u2022 Biomaterials have had a major impact on the contemporary medicine and \npatient care.\n\u2022 Used: artificial skin, artificial blood vessels, total artificial hearts, \npacemakers, dental fillings, wires, plates and pins for bone repair, total \nartificial joint replacements.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 63,
+          "score": 1.2550101280212402
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.10989010989010989,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer directly and accurately addresses the question by identifying Ti-6Al-4V as the titanium alloy used for decades as an implant material, aligning perfectly with the reference answer."
+    },
+    {
+      "id": "q006",
+      "question": "What is software architecture?",
+      "gold_answer": "Software architecture is the high-level structure of a software system: how the system is organized into major components and how those components interact.",
+      "predicted_answer": "## What is Software Architecture? A Detailed Summary\n\nSoftware architecture is fundamentally about defining the **high-level structure** of a software system. It moves beyond the details of writing code (algorithms) to focus on the overall organization, major components, and the relationships between them. As defined by Bass, Clements, and Kazman, it encompasses the **structures of a software system**, including its elements, their visible properties, and the relationships connecting them.\n\nA key aspect of this definition is that architecture focuses on what stakeholders can observe and reason about early in the development lifecycle\u2014such as performance characteristics, communication protocols, and interfaces. Unlike coding, which deals with *how* to implement a specific function, software architecture addresses **system-wide decisions** that impact the entire software lifecycle.\n\nMary Shaw and David Garlan further emphasize that architecture is concerned with selecting appropriate architectural elements, defining their interactions, and establishing the constraints that govern those elements. This means architecture prioritizes **structure and relationships** over minute implementation details.\n\n**Key Elements and Implications:**\n\nThe core elements of software architecture include **components, connectors, interfaces, and configurations**. These elements collectively describe both the static structure (what the system *is*) and the dynamic behavior (how the system *acts*).\n\n**Examples of Architectural Decisions:**\nArchitectural decisions dictate the overall blueprint. For instance, choosing between a **layered architecture** or a **client-server architecture** is a significant architectural choice that sets constraints for all subsequent design and coding.\n\n**Implications:**\nA well-defined architecture provides a robust framework. By establishing clear structures and constraints early on, architects ensure that system requirements can be satisfied and future design decisions are made coherently, making large-scale system analysis and design manageable.",
+      "contexts": [
+        {
+          "text": "Definition by Bass, Clements, and \nKazman\n\u25cf Bass, Clements, and Kazman define software \narchitecture as the structures of a software system, \nwhich comprise software elements, their externally \nvisible properties, and the relationships among them.\n\u25cf Externally visible properties include performance \ncharacteristics, communication protocols, and \ninterfaces.\n\u25cf This definition emphasizes that architecture is what \nstakeholders can observe and reason about early in \ndevelopment.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 16,
+          "score": 0.3787565231323242
+        },
+        {
+          "text": "What is Software Architecture?\n\u25cf Software Architecture refers to the high-level structure \nof a software system. It describes how a system is \norganized into major components and how these \ncomponents interact with each other.\n\u25cf Unlike coding, which focuses on writing algorithms, \nsoftware architecture focuses on system-wide \ndecisions that influence the entire software lifecycle.\n\u25cf For example, deciding whether an application should \nfollow a layered architecture or a client-server \narchitecture is an architectural decision.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 14,
+          "score": 0.3938395082950592
+        },
+        {
+          "text": "Definition by Shaw and Garlan\n\u25cf According to Mary Shaw and David Garlan, software \narchitecture is concerned with the selection of \narchitectural elements, their interactions, and the \nconstraints on those elements.\n\u25cf These constraints help provide a framework within \nwhich system requirements can be satisfied and \nfuture design decisions can be made.\n\u25cf This definition highlights that architecture is more \nabout structure and relationships than about \nimplementation details.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 15,
+          "score": 0.4749637842178345
+        },
+        {
+          "text": "Lecture 1: \nIntroduction \nto Software \nArchitecture\nModule 1 | Software Architecture\nIIIT Nagpur",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 0,
+          "file_type": "pdf",
+          "chunk_id": 13,
+          "score": 0.6050986051559448
+        },
+        {
+          "text": "Elements of Software Architecture\n\u25cfThe core elements of software architecture \nare components, connectors, interfaces, and \nconfigurations.\n\u25cfThese elements together describe both the \nstatic structure and dynamic behavior of a \nsystem.\n\u25cfUnderstanding these elements is essential for \nanalyzing and designing large-scale systems.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 19,
+          "score": 0.6236469745635986
+        }
+      ],
+      "retrieval_rank": 2,
+      "hit_at_1": false,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.5,
+      "token_f1": 0.14141414141414144,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures the core definition of software architecture provided in the reference answer and expands upon it with relevant concepts (components, relationships, architectural decisions). It is highly factual and comprehensive."
+    },
+    {
+      "id": "q007",
+      "question": "How do Shaw and Garlan define software architecture?",
+      "gold_answer": "Shaw and Garlan define software architecture as the selection of architectural elements, their interactions, and the constraints on those elements.",
+      "predicted_answer": "## Defining Software Architecture: Shaw & Garlan vs. Bass, Clements, and Kazman\n\nThe concept of software architecture is defined through various lenses, with key perspectives offered by Shaw and Garlan, and Bass, Clements, and Kazman. While both definitions converge on the idea of high-level structure, they emphasize different aspects of this structure.\n\n**Shaw and Garlan's Perspective:**\nShaw and Garlan define software architecture as being concerned with the **selection of architectural elements, their interactions, and the constraints imposed upon those elements.** The core focus here is establishing a framework. These constraints are crucial because they provide the necessary boundaries within which system requirements can be successfully met and future design decisions can be made systematically. This definition shifts the focus away from low-level implementation details toward the overall structure and relationships of the system.\n\n**Bass, Clements, and Kazman's Perspective:**\nIn contrast, Bass, Clements, and Kazman define software architecture as the **structures of a software system**, encompassing its elements, their externally visible properties, and the relationships connecting them. These \"externally visible properties\" include critical aspects like performance characteristics, communication protocols, and interfaces. This definition stresses that architecture is what stakeholders can observe and reason about early in the development lifecycle.\n\n**Synthesis and Implications:**\nTaken together, these definitions highlight that software architecture is fundamentally about **structure and relationships**, rather than implementation details (like specific algorithms). The lecture context further reinforces this by noting that architecture involves high-level system-wide decisions\u2014such as choosing between a layered versus a client-server organization\u2014which dictate the entire software lifecycle. In essence, Shaw and Garlan focus on *how* the structure is constrained to meet goals, while Bass et al. focus on *what* the resulting structure looks like from an external viewpoint.",
+      "contexts": [
+        {
+          "text": "Definition by Shaw and Garlan\n\u25cf According to Mary Shaw and David Garlan, software \narchitecture is concerned with the selection of \narchitectural elements, their interactions, and the \nconstraints on those elements.\n\u25cf These constraints help provide a framework within \nwhich system requirements can be satisfied and \nfuture design decisions can be made.\n\u25cf This definition highlights that architecture is more \nabout structure and relationships than about \nimplementation details.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 15,
+          "score": 0.3320501446723938
+        },
+        {
+          "text": "Definition by Bass, Clements, and \nKazman\n\u25cf Bass, Clements, and Kazman define software \narchitecture as the structures of a software system, \nwhich comprise software elements, their externally \nvisible properties, and the relationships among them.\n\u25cf Externally visible properties include performance \ncharacteristics, communication protocols, and \ninterfaces.\n\u25cf This definition emphasizes that architecture is what \nstakeholders can observe and reason about early in \ndevelopment.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 16,
+          "score": 0.7709800004959106
+        },
+        {
+          "text": "Lecture 1: \nIntroduction \nto Software \nArchitecture\nModule 1 | Software Architecture\nIIIT Nagpur",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 0,
+          "file_type": "pdf",
+          "chunk_id": 13,
+          "score": 0.8649640679359436
+        },
+        {
+          "text": "What is Software Architecture?\n\u25cf Software Architecture refers to the high-level structure \nof a software system. It describes how a system is \norganized into major components and how these \ncomponents interact with each other.\n\u25cf Unlike coding, which focuses on writing algorithms, \nsoftware architecture focuses on system-wide \ndecisions that influence the entire software lifecycle.\n\u25cf For example, deciding whether an application should \nfollow a layered architecture or a client-server \narchitecture is an architectural decision.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 14,
+          "score": 0.8800417184829712
+        },
+        {
+          "text": "Lecture 2: Software Modeling \nand Analysis\nModule 1 | Computer Architecture / \nSoftware Architecture\nIIIT Nagpur",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 0,
+          "file_type": "pdf",
+          "chunk_id": 0,
+          "score": 0.8981837034225464
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.12987012987012989,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures the core definition provided in the reference answer by correctly stating that Shaw and Garlan define software architecture as 'the selection of architectural elements, their interactions, and the constraints on those elements.' It also provides relevant context by contrasting it with another perspective (Bass et al.), which adds significant coverage and depth to the explanation."
+    },
+    {
+      "id": "q008",
+      "question": "How do Bass, Clements, and Kazman define software architecture?",
+      "gold_answer": "They define it as the structures of a software system, comprising software elements, their externally visible properties, and the relationships among them.",
+      "predicted_answer": "## Defining Software Architecture: The Perspectives of Bass, Clements, and Kazman\n\nBass, Clements, and Kazman define software architecture as the **structures of a software system**, encompassing its constituent software elements, their externally visible properties, and the relationships established among them. This definition places the focus on what is observable and reason-able to stakeholders early in the development process.\n\n**Key Aspects of the Bass, Clements, and Kazman Definition:**\n\n* **Focus on Structure and Relationships:** The core idea is that architecture describes *how* the system is organized, rather than *how* it is implemented (coding). It deals with the high-level organization of major components and their interactions.\n* **Externally Visible Properties:** These visible properties are crucial for understanding the system's behavior and constraints. Examples include:\n    * **Performance Characteristics:** How fast or responsive the system is.\n    * **Communication Protocols:** The rules governing how components exchange information.\n    * **Interfaces:** The defined points of interaction between components.\n\n**Implications and Contrast with Implementation:**\n\nThis perspective shifts the focus from low-level algorithmic details (coding) to high-level, system-wide decisions that govern the entire software lifecycle. For instance, choosing between a **layered architecture** or a **client-server architecture** is an architectural decision, as it dictates the overall structure and constraints of the final product.\n\n**Supporting Context:**\n\nWhile Bass, Clements, and Kazman emphasize observable properties, other views, such as that of Shaw and Garlan, focus more explicitly on the **selection of architectural elements and the constraints** placed upon them to ensure system requirements are met. Ultimately, software architecture involves managing the core elements\u2014components, connectors, interfaces, and configurations\u2014to define both the static structure and dynamic behavior of a large-scale system.",
+      "contexts": [
+        {
+          "text": "Definition by Bass, Clements, and \nKazman\n\u25cf Bass, Clements, and Kazman define software \narchitecture as the structures of a software system, \nwhich comprise software elements, their externally \nvisible properties, and the relationships among them.\n\u25cf Externally visible properties include performance \ncharacteristics, communication protocols, and \ninterfaces.\n\u25cf This definition emphasizes that architecture is what \nstakeholders can observe and reason about early in \ndevelopment.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 16,
+          "score": 0.3339040279388428
+        },
+        {
+          "text": "What is Software Architecture?\n\u25cf Software Architecture refers to the high-level structure \nof a software system. It describes how a system is \norganized into major components and how these \ncomponents interact with each other.\n\u25cf Unlike coding, which focuses on writing algorithms, \nsoftware architecture focuses on system-wide \ndecisions that influence the entire software lifecycle.\n\u25cf For example, deciding whether an application should \nfollow a layered architecture or a client-server \narchitecture is an architectural decision.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 14,
+          "score": 0.7038887143135071
+        },
+        {
+          "text": "Definition by Shaw and Garlan\n\u25cf According to Mary Shaw and David Garlan, software \narchitecture is concerned with the selection of \narchitectural elements, their interactions, and the \nconstraints on those elements.\n\u25cf These constraints help provide a framework within \nwhich system requirements can be satisfied and \nfuture design decisions can be made.\n\u25cf This definition highlights that architecture is more \nabout structure and relationships than about \nimplementation details.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 15,
+          "score": 0.7315809726715088
+        },
+        {
+          "text": "Elements of Software Architecture\n\u25cfThe core elements of software architecture \nare components, connectors, interfaces, and \nconfigurations.\n\u25cfThese elements together describe both the \nstatic structure and dynamic behavior of a \nsystem.\n\u25cfUnderstanding these elements is essential for \nanalyzing and designing large-scale systems.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 19,
+          "score": 0.7606946229934692
+        },
+        {
+          "text": "Lecture 1: \nIntroduction \nto Software \nArchitecture\nModule 1 | Software Architecture\nIIIT Nagpur",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 0,
+          "file_type": "pdf",
+          "chunk_id": 13,
+          "score": 0.8121311664581299
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.13651877133105803,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately captures the core definition provided in the reference answer and elaborates on the key aspects mentioned (structure, visible properties, relationships). It is a comprehensive and factually correct expansion of the reference."
+    },
+    {
+      "id": "q009",
+      "question": "What is the difference between software architecture and software design?",
+      "gold_answer": "Architecture deals with high-level system organization, while design focuses on the internal details of individual components.",
+      "predicted_answer": "## Software Architecture vs. Software Design: A Detailed Comparison\n\nSoftware architecture and software design are closely related yet distinct concepts that are crucial for the successful development of any complex software system. While both deal with structuring a system, they operate at different levels of abstraction and focus on different aspects of the development process.\n\n### Key Differences Summarized\n\n| Feature | Software Architecture | Software Design |\n| :--- | :--- | :--- |\n| **Focus Level** | High-level, system-wide organization. | Low-level, internal details of individual components. |\n| **Scope** | How major components interact and the overall structure of the system. | How classes, modules, functions, and objects within a component are structured. |\n| **Concerned With** | System-wide decisions, constraints, and relationships (e.g., choosing an architectural style). | Implementation details, algorithms, data structures, and class relationships. |\n| **Time Horizon** | Long-term; influences the entire software lifecycle. | Short-to-medium term; focuses on specific implementation details within a module or component. |\n| **Stakeholders** | Architects, senior developers, stakeholders (focusing on quality attributes). | Developers implementing the code. |\n| **Impact** | Determines system qualities like performance, scalability, and maintainability. | Determines the correctness, efficiency, and readability of the code implementation. |\n\n### In-Depth Explanation\n\n#### 1. Software Architecture: The Blueprint of the System (The \"What\" and \"How it Connects\")\n\nSoftware architecture deals with the **high-level structure** of a software system. It is concerned with organizing the system into major components, defining how these components are structured, and specifying the relationships and interactions between them.\n\n*   **Focus:** System organization, component decomposition, and the selection of overarching patterns (e.g., monolithic, microservices, layered).\n*   **Nature:** Architectural decisions are **system-wide** and often involve trade-offs concerning non-functional requirements (quality attributes) such as performance, scalability, security, and maintainability.\n*   **Definitions Highlighted:** Bass, Clements, and Kazman define it as the *structures of a software system*, focusing on externally visible properties like performance characteristics and communication protocols. Shaw and Garlan emphasize that architecture is about selecting elements and constraints to provide a framework for satisfying requirements.\n\n#### 2. Software",
+      "contexts": [
+        {
+          "text": "Architecture vs Design\n\u25cfSoftware architecture and software design are \nclosely related but distinct concepts.\n\u25cfArchitecture deals with high-level system \norganization, while design focuses on the \ninternal details of individual components.\n\u25cfFor example, deciding to use a microservices \narchitecture is an architectural decision, while \ndesigning classes inside a service is a design \nactivity.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 17,
+          "score": 0.4711344242095947
+        },
+        {
+          "text": "What is Software Architecture?\n\u25cf Software Architecture refers to the high-level structure \nof a software system. It describes how a system is \norganized into major components and how these \ncomponents interact with each other.\n\u25cf Unlike coding, which focuses on writing algorithms, \nsoftware architecture focuses on system-wide \ndecisions that influence the entire software lifecycle.\n\u25cf For example, deciding whether an application should \nfollow a layered architecture or a client-server \narchitecture is an architectural decision.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 14,
+          "score": 0.510688304901123
+        },
+        {
+          "text": "Definition by Bass, Clements, and \nKazman\n\u25cf Bass, Clements, and Kazman define software \narchitecture as the structures of a software system, \nwhich comprise software elements, their externally \nvisible properties, and the relationships among them.\n\u25cf Externally visible properties include performance \ncharacteristics, communication protocols, and \ninterfaces.\n\u25cf This definition emphasizes that architecture is what \nstakeholders can observe and reason about early in \ndevelopment.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 16,
+          "score": 0.583938479423523
+        },
+        {
+          "text": "Definition by Shaw and Garlan\n\u25cf According to Mary Shaw and David Garlan, software \narchitecture is concerned with the selection of \narchitectural elements, their interactions, and the \nconstraints on those elements.\n\u25cf These constraints help provide a framework within \nwhich system requirements can be satisfied and \nfuture design decisions can be made.\n\u25cf This definition highlights that architecture is more \nabout structure and relationships than about \nimplementation details.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 15,
+          "score": 0.6642266511917114
+        },
+        {
+          "text": "Why Software Architecture \nMatters\n\u25cfSoftware architecture has a strong impact on \nsystem qualities such as performance, \nscalability, and maintainability.\n\u25cfArchitectural decisions are difficult and costly \nto change once the system is implemented.\n\u25cfA well-designed architecture reduces \nlong-term maintenance effort and \ndevelopment cost.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 20,
+          "file_type": "pdf",
+          "chunk_id": 30,
+          "score": 0.7769159078598022
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.1021021021021021,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately and comprehensively explains the difference between software architecture and software design by focusing on their respective levels of abstraction, scope, concerns, and impact, directly addressing the prompt."
+    },
+    {
+      "id": "q010",
+      "question": "What are the core elements of software architecture?",
+      "gold_answer": "The core elements are components, connectors, interfaces, and configurations.",
+      "predicted_answer": "## Core Elements of Software Architecture: A Detailed Summary\n\nSoftware architecture is fundamentally about structuring a software system to meet its requirements effectively. It moves beyond the details of coding (algorithms) to focus on **system-wide decisions** that govern how the system is organized and how its parts interact.\n\n### The Core Building Blocks\n\nThe foundation of any software architecture rests upon four core, interconnected elements:\n\n1. **Components:** These are the fundamental building blocks or modules of the system. They represent distinct functional units within the software (e.g., a specific service, a module, or a class).\n2. **Connectors:** These define the mechanisms by which components communicate and interact with one another. Connectors manage the flow of information between different parts of the system.\n3. **Interfaces:** These specify the contracts or boundaries through which components expose their functionality and how they can be used by others. Interfaces define *what* a component does, without necessarily revealing *how* it does it.\n4. **Configurations:** These represent the specific settings, rules, and constraints applied to the components, connectors, and interfaces to realize the desired system behavior.\n\nTogether, these elements describe both the **static structure** (the arrangement of parts) and the **dynamic behavior** (how those parts operate and communicate) of the entire system.\n\n### Defining Software Architecture\n\nThe concept is defined by emphasizing structure and relationships over implementation:\n\n* **Bass, Clements, and Kazman's View:** They define architecture as the **structures of a software system**, encompassing its elements, their externally visible properties (like performance or protocols), and the relationships among them. This highlights that architecture is what stakeholders can observe and reason about early in development.\n* **Shaw and Garlan's View:** They focus on the **selection of architectural elements, their interactions, and the constraints** placed upon them. This emphasizes that architecture provides a framework that allows system requirements to be satisfied and guides future design decisions, focusing heavily on structure rather than low-level implementation details.\n\n### Why Software Architecture Matters\n\nThe significance of defining and designing an architecture cannot be overstated:\n\n* **Impact on Quality:** Architectural choices directly determine critical system qualities such as **performance, scalability, and maintainability**.\n* **Cost of Change:** Architectural decisions are inherently difficult and costly to alter once the system is implemented. A sound initial design minimizes these long-term modification costs.\n* **Long-Term Vi",
+      "contexts": [
+        {
+          "text": "Elements of Software Architecture\n\u25cfThe core elements of software architecture \nare components, connectors, interfaces, and \nconfigurations.\n\u25cfThese elements together describe both the \nstatic structure and dynamic behavior of a \nsystem.\n\u25cfUnderstanding these elements is essential for \nanalyzing and designing large-scale systems.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 19,
+          "score": 0.28296345472335815
+        },
+        {
+          "text": "Definition by Bass, Clements, and \nKazman\n\u25cf Bass, Clements, and Kazman define software \narchitecture as the structures of a software system, \nwhich comprise software elements, their externally \nvisible properties, and the relationships among them.\n\u25cf Externally visible properties include performance \ncharacteristics, communication protocols, and \ninterfaces.\n\u25cf This definition emphasizes that architecture is what \nstakeholders can observe and reason about early in \ndevelopment.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 16,
+          "score": 0.5946379899978638
+        },
+        {
+          "text": "What is Software Architecture?\n\u25cf Software Architecture refers to the high-level structure \nof a software system. It describes how a system is \norganized into major components and how these \ncomponents interact with each other.\n\u25cf Unlike coding, which focuses on writing algorithms, \nsoftware architecture focuses on system-wide \ndecisions that influence the entire software lifecycle.\n\u25cf For example, deciding whether an application should \nfollow a layered architecture or a client-server \narchitecture is an architectural decision.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 14,
+          "score": 0.6397621631622314
+        },
+        {
+          "text": "Definition by Shaw and Garlan\n\u25cf According to Mary Shaw and David Garlan, software \narchitecture is concerned with the selection of \narchitectural elements, their interactions, and the \nconstraints on those elements.\n\u25cf These constraints help provide a framework within \nwhich system requirements can be satisfied and \nfuture design decisions can be made.\n\u25cf This definition highlights that architecture is more \nabout structure and relationships than about \nimplementation details.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 15,
+          "score": 0.710662841796875
+        },
+        {
+          "text": "Why Software Architecture \nMatters\n\u25cfSoftware architecture has a strong impact on \nsystem qualities such as performance, \nscalability, and maintainability.\n\u25cfArchitectural decisions are difficult and costly \nto change once the system is implemented.\n\u25cfA well-designed architecture reduces \nlong-term maintenance effort and \ndevelopment cost.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 20,
+          "file_type": "pdf",
+          "chunk_id": 30,
+          "score": 0.7517094612121582
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.046511627906976744,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately identifies the core elements of software architecture as components, connectors, interfaces, and configurations, directly matching the reference answer."
+    },
+    {
+      "id": "q011",
+      "question": "What is an explicit connector?",
+      "gold_answer": "An explicit connector is modeled as a separate, first-class architectural element; it is easier to analyze, modify, and replace and is common in distributed systems.",
+      "predicted_answer": "## Explicit Connectors: A Detailed Summary\n\nAn **explicit connector** is a specific type of architectural element that is modeled as a distinct, first-class component within a system's design. Unlike implicit methods of communication, explicit connectors are intentionally represented as separate entities in architectural diagrams, making the flow of interaction transparent and manageable.\n\n**Key Characteristics:**\nThe defining feature of explicit connectors is their separation from the core computation logic. They are treated as independent elements, which offers significant advantages: they are **easier to analyze, modify, and replace** than communication embedded within code. This characteristic makes them particularly valuable in complex environments like distributed systems where managing inter-component interaction is crucial.\n\n**Contrast with Implicit Connectors:**\nExplicit connectors stand in contrast to **implicit connectors**, which are communication mechanisms hidden *inside* the programming language or execution mechanism (e.g., procedure calls or shared variables). While implicit methods are often easier for developers to use initially, they make system-wide analysis and modification significantly more difficult.\n\n**Types of Explicit Connectors:**\nExplicit connectors define *how* components interact. The provided context outlines several common types:\n1. **Message Passing:** Components communicate by sending discrete messages.\n2. **Event-Based Connectors:** Communication is driven by events (one component generates an event, others react).\n3. **Pipes and Filters:** Data flows sequentially through a pipeline where the output of one component feeds into the input of the next.\n4. **Client\u2013Server Middleware:** A layer manages the communication protocols between distinct client and server entities.\n5. **Shared Repositories:** Components interact by reading and writing to a central, explicitly modeled data store.\n\n**Implications:**\nBy modeling connectors explicitly, architects gain a clearer, more modular view of system dependencies. This explicit representation facilitates better design, testing, and maintenance, leading to more robust and scalable software architectures.",
+      "contexts": [
+        {
+          "text": "2- Explicit Connectors\nAn explicit connector is a connector that is modeled as a \nseparate, first-class architectural element.\n Key Characteristics of Explicit Connectors\n\u25cf Shown explicitly in architecture diagrams\u25cf Treated as independent elements\u25cf Easier to analyze, modify, and replace\u25cf Very common in distributed systems",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 13,
+          "file_type": "pdf",
+          "chunk_id": 25,
+          "score": 0.5248806476593018
+        },
+        {
+          "text": "Types of Connectors\n Connectors may be implicit or explicit\n1-  Implicit: \nAn implicit connector is a connector that is not  represented as a separate architectural element.\nIt is hidden inside the programming language or execution mechanism.\nKey Characteristics of Implicit Connectors\n\u25cf Not shown as separate boxes or elements\n\u25cf Communication is embedded inside components\n\u25cf Easy to use but harder to analyze\n\u25cf Common in traditional programming",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 11,
+          "file_type": "pdf",
+          "chunk_id": 23,
+          "score": 0.710496187210083
+        },
+        {
+          "text": "Types of Explicit Connectors\n1-Message Passing\nComponents communicate by sending messages.\n2-Event-Based Connectors\nOne component generates an event, and other components react to it.\n3-Pipes and Filters\nOutput of one component becomes input of another through a pipe.\n4-Client\u2013Server Middleware\nA middleware layer manages communication between client and server.\n5-Shared Repositories \nComponents communicate through a central data store that is explicitly modeled.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 14,
+          "file_type": "pdf",
+          "chunk_id": 26,
+          "score": 0.8041085004806519
+        },
+        {
+          "text": "Types of Implicit Connectors\n1- Procedure / Function Calls\nOne component calls a function or method of another \ncomponent.\n2- Shared Data / Shared Variables\nMultiple components communicate by reading and writing \nshared data.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 12,
+          "file_type": "pdf",
+          "chunk_id": 24,
+          "score": 0.8074911832809448
+        },
+        {
+          "text": "Connectors\n\u25cfConnectors are architectural elements that \nenable communication and coordination \nbetween components.\n\u25cfThey define how components interact rather \nthan what computation is performed.\n\u25cfExamples include procedure calls, message \nqueues, and event buses.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 10,
+          "file_type": "pdf",
+          "chunk_id": 22,
+          "score": 1.0044901371002197
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.15723270440251572,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer is highly accurate. It correctly identifies the core concept of an explicit connector (modeled as a separate element), explains its key advantages (easier to analyze/modify), contrasts it with implicit connectors, and provides relevant examples, fully covering the information in the reference answer."
+    },
+    {
+      "id": "q012",
+      "question": "Why does software architecture matter?",
+      "gold_answer": "It strongly affects system qualities such as performance, scalability, and maintainability; architectural decisions are costly to change, and good architecture reduces long-term maintenance effort and cost.",
+      "predicted_answer": "## Why Software Architecture Matters: A Detailed Summary\n\nSoftware architecture is a fundamental concept that dictates the high-level structure of a software system. Understanding and making sound architectural decisions is crucial because they profoundly impact the long-term success, quality, and cost of the entire software lifecycle.\n\n### Core Importance and Impact\n\nThe primary reason software architecture matters lies in its strong influence over critical **system qualities**:\n\n* **Performance:** How fast the system operates.\n* **Scalability:** The system's ability to handle increasing workloads efficiently.\n* **Maintainability:** How easily the system can be understood, modified, and fixed over time.\n\nArchitectural decisions are inherently **difficult and costly to change** once the system is implemented. Therefore, a well-designed architecture serves as a foundation that significantly **reduces long-term maintenance effort and overall development cost.**\n\n### Defining Software Architecture\n\nSoftware architecture is not about writing code; it focuses on **system-wide organization**. It describes *how* a system is organized into major components and *how* these components interact with one another.\n\n**Key Distinctions:**\n\n* **Architecture vs. Design:** While closely related, they are distinct.\n    * **Architecture** deals with the **high-level structure** and overall system organization (e.g., choosing a microservices approach).\n    * **Design** focuses on the **internal details** of individual components (e.g., designing the classes within a single service).\n\n### Formal Definitions\n\nThe concept is formally defined by experts to emphasize its focus on structure and relationships rather than implementation:\n\n* **Shaw and Garlan:** Architecture concerns the **selection of architectural elements, their interactions, and the constraints** placed upon those elements. These constraints provide a framework for satisfying requirements and guiding future design choices.\n* **Bass, Clements, and Kazman:** They define architecture as the **structures of a software system**, encompassing its software elements, their externally visible properties (like performance characteristics and interfaces), and the relationships among them. This highlights that architecture defines what stakeholders can observe and reason about early in development.\n\nIn essence, software architecture provides the necessary structure and constraints that allow developers to manage complexity, ensure quality attributes are met, and make informed decisions throughout the entire system lifecycle.",
+      "contexts": [
+        {
+          "text": "Why Software Architecture \nMatters\n\u25cfSoftware architecture has a strong impact on \nsystem qualities such as performance, \nscalability, and maintainability.\n\u25cfArchitectural decisions are difficult and costly \nto change once the system is implemented.\n\u25cfA well-designed architecture reduces \nlong-term maintenance effort and \ndevelopment cost.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 20,
+          "file_type": "pdf",
+          "chunk_id": 30,
+          "score": 0.4132067859172821
+        },
+        {
+          "text": "What is Software Architecture?\n\u25cf Software Architecture refers to the high-level structure \nof a software system. It describes how a system is \norganized into major components and how these \ncomponents interact with each other.\n\u25cf Unlike coding, which focuses on writing algorithms, \nsoftware architecture focuses on system-wide \ndecisions that influence the entire software lifecycle.\n\u25cf For example, deciding whether an application should \nfollow a layered architecture or a client-server \narchitecture is an architectural decision.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 14,
+          "score": 0.5771216154098511
+        },
+        {
+          "text": "Architecture vs Design\n\u25cfSoftware architecture and software design are \nclosely related but distinct concepts.\n\u25cfArchitecture deals with high-level system \norganization, while design focuses on the \ninternal details of individual components.\n\u25cfFor example, deciding to use a microservices \narchitecture is an architectural decision, while \ndesigning classes inside a service is a design \nactivity.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 17,
+          "score": 0.5868200659751892
+        },
+        {
+          "text": "Definition by Shaw and Garlan\n\u25cf According to Mary Shaw and David Garlan, software \narchitecture is concerned with the selection of \narchitectural elements, their interactions, and the \nconstraints on those elements.\n\u25cf These constraints help provide a framework within \nwhich system requirements can be satisfied and \nfuture design decisions can be made.\n\u25cf This definition highlights that architecture is more \nabout structure and relationships than about \nimplementation details.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 15,
+          "score": 0.5882158279418945
+        },
+        {
+          "text": "Definition by Bass, Clements, and \nKazman\n\u25cf Bass, Clements, and Kazman define software \narchitecture as the structures of a software system, \nwhich comprise software elements, their externally \nvisible properties, and the relationships among them.\n\u25cf Externally visible properties include performance \ncharacteristics, communication protocols, and \ninterfaces.\n\u25cf This definition emphasizes that architecture is what \nstakeholders can observe and reason about early in \ndevelopment.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 16,
+          "score": 0.6537190675735474
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.12602739726027395,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures all the key points from the reference answer. It correctly identifies the impact on performance, scalability, and maintainability, the cost of change, and the reduction in long-term maintenance effort. It also provides valuable context by defining architecture versus design and referencing formal definitions, going beyond a simple restatement."
+    },
+    {
+      "id": "q013",
+      "question": "What is software modeling?",
+      "gold_answer": "Software modeling is the process of creating abstract representations of a software system to understand, analyze, and communicate its behavior and structure before implementation.",
+      "predicted_answer": "## What is Software Modeling?\n\nSoftware modeling is fundamentally the process of creating **abstract representations** of a software system. Instead of dealing with the overwhelming complexity of a complete system directly, modeling allows developers and stakeholders to create simplified, conceptual views of how the software should behave and be structured *before* any actual coding begins. The primary goal of this process is to facilitate better **understanding, analysis, and communication** of the system's behavior and structure.\n\nA key benefit of modeling is its ability to **reduce complexity**. By focusing only on the relevant aspects of the system, models help manage intricate details, making the system easier to grasp than a monolithic implementation.\n\n### Why is Software Modeling Necessary?\n\nReal-world software systems are inherently complex. Modeling addresses this complexity by enabling early identification of potential issues, such as errors, inconsistencies, and missing requirements. Performing this analysis during the conceptual phase significantly **reduces development cost and risk** compared to finding these flaws during later testing or deployment.\n\n### Analysis Modeling: Understanding \"What\"\n\nA specific and crucial type of modeling is **Analysis Modeling**. This type focuses on understanding *what* the system should do, entirely independent of *how* it will be implemented. It achieves this by representing system requirements using structured visual tools, such as diagrams and models (e.g., flowcharts, data flow diagrams). These models serve as vital communication tools, bridging the gap between vague user requirements and the eventual technical architecture.\n\n### Model vs. Real System\n\nIt is important to remember that a model is not the actual software; it is a **simplified abstraction** of the real system. Analogous to a map representing a city, a software model represents only the necessary elements required for analysis\u2014it omits unnecessary implementation details. This simplification allows stakeholders to focus on the essential relationships and logic without being bogged down by implementation specifics.",
+      "contexts": [
+        {
+          "text": "What is Software Modeling?\n\u2022 Software modeling is the process of creating \nabstract representations of a software system.\n\u2022 A model helps us understand, analyze, and \ncommunicate system behavior and structure \nbefore implementation.\n\u2022 Models reduce complexity by focusing only on \nrelevant aspects of the system.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 1,
+          "score": 0.4094240367412567
+        },
+        {
+          "text": "Why Software Modeling is Needed\n\u2022 Real-world software systems are complex and \ndifficult to understand as a whole.\n\u2022 Modeling helps identify errors, \ninconsistencies, and missing requirements \nearly.\n\u2022 Early modeling reduces development cost and \nrisk.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 2,
+          "score": 0.6062721014022827
+        },
+        {
+          "text": "Analysis Modeling\n\u2022 Analysis modeling represents system \nrequirements using diagrams and models.\n\u2022 It helps visualize system behavior and data \nflow.\n\u2022 Models serve as communication tools \nbetween stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 9,
+          "score": 0.7806068062782288
+        },
+        {
+          "text": "Role of Analysis Modeling\n\u2022 Analysis modeling is concerned with \nunderstanding WHAT the system should do, \nindependent of implementation.\n\u2022 It represents user requirements in a \nstructured, visual form to reduce ambiguity.\n\u2022 Models act as a bridge between requirements \nand architecture.\n\u2022 They support early evaluation of design \nalternatives.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 32,
+          "score": 0.8258284330368042
+        },
+        {
+          "text": "Model vs Real System\n\u2022 A model is a simplified version of the real \nsystem.\n\u2022 It does not include every detail, only what is \nnecessary for understanding or analysis.\n\u2022 Just like a map represents a city, a model \nrepresents a software system.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 3,
+          "score": 0.9168273210525513
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.1276595744680851,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer is highly accurate. It correctly defines software modeling as creating abstract representations for understanding, analysis, and communication, covers the key benefits (reducing complexity), explains why it's necessary (risk reduction), introduces a specific type (Analysis Modeling), and clarifies the relationship between the model and the real system, aligning very closely with the reference answer."
+    },
+    {
+      "id": "q014",
+      "question": "Why is software modeling needed?",
+      "gold_answer": "Real-world systems are complex; modeling helps identify errors, inconsistencies, and missing requirements early, reducing development cost and risk.",
+      "predicted_answer": "## Why is Software Modeling Needed?\n\nSoftware modeling is a crucial practice born out of the inherent complexity of real-world software systems. Because these systems are often intricate and difficult to grasp as a whole, **modeling provides the necessary tools to manage this complexity** by creating abstract representations of the system. Essentially, it is the process of creating visual or formal representations that help us understand, analyze, and communicate the system's intended behavior and structure *before* any actual coding begins.\n\nThe primary need for modeling stems from its ability to **proactively identify problems**. By visualizing the system, models help teams catch errors, inconsistencies, and missing requirements early in the development lifecycle. This early detection is vital because fixing an error during the requirements or design phase is significantly less costly and riskier than discovering it during final testing or deployment.\n\nA key application of this is **Analysis Modeling**, which focuses on understanding *what* the system must do, independent of *how* it will be implemented. Analysis models use diagrams and structured representations to visualize user requirements, data flows, and system behavior. For example, a data flow diagram can clearly illustrate how information moves through a system, acting as a bridge between vague stakeholder needs and concrete architectural design choices.\n\nThe implications of proper modeling are substantial: it leads to **reduced development cost and risk** by minimizing costly rework later on. Furthermore, models serve as powerful communication tools, allowing developers, analysts, and stakeholders to share a common understanding of the system. Ultimately, modeling provides a much better foundation for making sound architectural decisions and ensures that the final software accurately meets the intended needs.",
+      "contexts": [
+        {
+          "text": "Why Software Modeling is Needed\n\u2022 Real-world software systems are complex and \ndifficult to understand as a whole.\n\u2022 Modeling helps identify errors, \ninconsistencies, and missing requirements \nearly.\n\u2022 Early modeling reduces development cost and \nrisk.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 2,
+          "score": 0.3055818974971771
+        },
+        {
+          "text": "What is Software Modeling?\n\u2022 Software modeling is the process of creating \nabstract representations of a software system.\n\u2022 A model helps us understand, analyze, and \ncommunicate system behavior and structure \nbefore implementation.\n\u2022 Models reduce complexity by focusing only on \nrelevant aspects of the system.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 1,
+          "score": 0.6588372588157654
+        },
+        {
+          "text": "Role of Analysis Modeling\n\u2022 Analysis modeling is concerned with \nunderstanding WHAT the system should do, \nindependent of implementation.\n\u2022 It represents user requirements in a \nstructured, visual form to reduce ambiguity.\n\u2022 Models act as a bridge between requirements \nand architecture.\n\u2022 They support early evaluation of design \nalternatives.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 32,
+          "score": 0.8097423315048218
+        },
+        {
+          "text": "Analysis Modeling\n\u2022 Analysis modeling represents system \nrequirements using diagrams and models.\n\u2022 It helps visualize system behavior and data \nflow.\n\u2022 Models serve as communication tools \nbetween stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 9,
+          "score": 0.8465679883956909
+        },
+        {
+          "text": "Benefits of Proper Modeling and \nAnalysis\n\u2022 Improved understanding of system \nrequirements.\n\u2022 Reduced rework and development cost.\n\u2022 Better foundation for architectural decisions.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 12,
+          "file_type": "pdf",
+          "chunk_id": 12,
+          "score": 0.8771288990974426
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.10958904109589042,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures all the key points from the reference answer. It correctly identifies complexity management, early error detection, reduced cost/risk, and communication as the main reasons for needing software modeling."
+    },
+    {
+      "id": "q015",
+      "question": "What is abstraction in software engineering?",
+      "gold_answer": "Abstraction is the technique of hiding unnecessary details so developers can focus on what a system does rather than how it is implemented.",
+      "predicted_answer": "## Abstraction in Software Engineering: A Detailed Summary\n\nAbstraction in software engineering is a fundamental technique centered on **hiding unnecessary details** and exposing only the essential information relevant to the user or another part of the system. The core goal of abstraction is to allow developers to focus on *what* a system does rather than getting bogged down in *how* it is implemented. This principle is crucial for managing complexity, improving modularity, and facilitating easier development and maintenance.\n\n**Key Concepts and Types:**\n\nAbstraction allows complex systems to be broken down into manageable, conceptual layers. There are several ways this concept manifests:\n\n1. **Data Abstraction:** Focuses on *what* data is stored and how it is organized, hiding the underlying physical storage details.\n2. **Functional Abstraction:** Focuses on *what operations* or services the system performs, abstracting away the specific algorithms used to execute those functions.\n3. **Architectural Abstraction:** Focuses on the overall *system structure* and the relationships between major components, defining the high-level organization of the software.\n\n**Implications and Context:**\n\nAbstraction is fundamental to modeling and designing software architecture. For instance, in a compiler, the complex process of translation (involving scanner, parser, analyzer, etc.) is abstracted away from the end-user; they only interact with the final code generation step. This mirrors the definition of **Software Architecture**, which describes the high-level structure, component organization, and interactions within a system\u2014focusing on externally visible properties like performance and interfaces rather than internal coding specifics.\n\nIn essence, abstraction shifts the focus from low-level implementation details to high-level design decisions, enabling developers to manage complexity effectively throughout the entire software lifecycle.",
+      "contexts": [
+        {
+          "text": "Abstraction in Software \nEngineering\n\u2022 Abstraction is the technique of hiding \nunnecessary details.\n\u2022 It allows developers to focus on what a system \ndoes rather than how it is implemented.\n\u2022 Abstraction is fundamental to modeling and \narchitecture.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 4,
+          "score": 0.2541854977607727
+        },
+        {
+          "text": "Types of Abstraction\n\u2022 Data abstraction focuses on what data is \nstored.\n\u2022 Functional abstraction focuses on what \noperations are performed.\n\u2022 Architectural abstraction focuses on system \nstructure.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 5,
+          "score": 0.73844313621521
+        },
+        {
+          "text": "Example: Compiler Architecture\n\u25cfA compiler is a classic example used to explain \nsoftware architecture concepts.\n\u25cfIt consists of components such as scanner, \nparser, semantic analyzer, and code generator.\n\u25cfEach component performs a specific task and \npasses its output to the next component.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 18,
+          "file_type": "pdf",
+          "chunk_id": 29,
+          "score": 0.957423746585846
+        },
+        {
+          "text": "Definition by Bass, Clements, and \nKazman\n\u25cf Bass, Clements, and Kazman define software \narchitecture as the structures of a software system, \nwhich comprise software elements, their externally \nvisible properties, and the relationships among them.\n\u25cf Externally visible properties include performance \ncharacteristics, communication protocols, and \ninterfaces.\n\u25cf This definition emphasizes that architecture is what \nstakeholders can observe and reason about early in \ndevelopment.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 16,
+          "score": 0.9808827042579651
+        },
+        {
+          "text": "What is Software Architecture?\n\u25cf Software Architecture refers to the high-level structure \nof a software system. It describes how a system is \norganized into major components and how these \ncomponents interact with each other.\n\u25cf Unlike coding, which focuses on writing algorithms, \nsoftware architecture focuses on system-wide \ndecisions that influence the entire software lifecycle.\n\u25cf For example, deciding whether an application should \nfollow a layered architecture or a client-server \narchitecture is an architectural decision.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 14,
+          "score": 1.0061075687408447
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.14383561643835616,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures the core definition of abstraction provided in the reference answer and expands upon it with relevant concepts (Data, Functional, Architectural Abstraction) and implications, providing a comprehensive explanation."
+    },
+    {
+      "id": "q016",
+      "question": "What is software analysis?",
+      "gold_answer": "Software analysis is the activity of understanding and defining what the system should do, focusing on the problem domain before design and implementation.",
+      "predicted_answer": "## What is Software Analysis?\n\nSoftware analysis is the foundational phase in the software development lifecycle focused on **understanding and defining precisely what a system is supposed to do**. Unlike design or implementation, analysis concentrates entirely on the **problem domain**\u2014figuring out *what* the user needs and *what* the system must accomplish, rather than immediately focusing on *how* to build it. This crucial phase always precedes the design and subsequent implementation stages.\n\nThe primary objectives of software analysis are to achieve a clear and unambiguous understanding of the requirements. This involves:\n1. **Understanding User Requirements:** Eliciting and comprehending the needs of the end-users.\n2. **Identifying Boundaries and Constraints:** Determining the scope of the system and any limitations it must operate within.\n3. **Ensuring Correctness and Completeness:** Verifying that all necessary requirements are captured accurately.\n\nTo achieve this understanding, software analysis heavily relies on **Analysis Modeling**. This involves representing the gathered requirements using structured visual tools, such as diagrams and models. These models are essential communication tools, helping stakeholders visualize system behavior, data flows, and relationships. By focusing solely on *what* the system should do, analysis modeling reduces ambiguity and acts as a vital bridge connecting the initial requirements to the later architectural design.\n\nFor instance, in complex systems like a **Compiler Architecture**, analysis helps define the necessary components (scanner, parser, code generator) and their interactions, ensuring that the overall functional requirements are met before any specific coding begins. In essence, software analysis ensures that the team is building the *right* system before they worry about building it *right*.",
+      "contexts": [
+        {
+          "text": "Software Analysis \u2013 Definition\n\u2022 Software analysis is the activity of \nunderstanding and defining what the system \nshould do.\n\u2022 It focuses on the problem domain rather than \nthe solution.\n\u2022 Analysis is performed before design and \nimplementation.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 6,
+          "file_type": "pdf",
+          "chunk_id": 6,
+          "score": 0.37006300687789917
+        },
+        {
+          "text": "Objectives of Software Analysis\n\u2022 Understand user requirements clearly.\n\u2022 Identify system boundaries and constraints.\n\u2022 Ensure correctness and completeness of \nrequirements.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 7,
+          "score": 0.6474616527557373
+        },
+        {
+          "text": "Analysis Modeling\n\u2022 Analysis modeling represents system \nrequirements using diagrams and models.\n\u2022 It helps visualize system behavior and data \nflow.\n\u2022 Models serve as communication tools \nbetween stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 9,
+          "score": 0.7999697923660278
+        },
+        {
+          "text": "Role of Analysis Modeling\n\u2022 Analysis modeling is concerned with \nunderstanding WHAT the system should do, \nindependent of implementation.\n\u2022 It represents user requirements in a \nstructured, visual form to reduce ambiguity.\n\u2022 Models act as a bridge between requirements \nand architecture.\n\u2022 They support early evaluation of design \nalternatives.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 32,
+          "score": 0.8176289796829224
+        },
+        {
+          "text": "Example: Compiler Architecture\n\u25cfA compiler is a classic example used to explain \nsoftware architecture concepts.\n\u25cfIt consists of components such as scanner, \nparser, semantic analyzer, and code generator.\n\u25cfEach component performs a specific task and \npasses its output to the next component.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 18,
+          "file_type": "pdf",
+          "chunk_id": 29,
+          "score": 0.9397950172424316
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.15658362989323846,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer is highly accurate. It correctly defines software analysis as understanding and defining what the system should do before design/implementation, covers the focus on the problem domain, lists key objectives (understanding requirements, boundaries, correctness), introduces analysis modeling, and provides a relevant example. It comprehensively covers the reference answer."
+    },
+    {
+      "id": "q017",
+      "question": "What is the difference between analysis and design?",
+      "gold_answer": "Analysis describes what the system should do and is problem-oriented; design describes how the system will do it and is solution-oriented.",
+      "predicted_answer": "## The Difference Between Analysis and Design\n\nThe distinction between analysis and design is fundamental in any problem-solving process, particularly in software engineering. Essentially, **analysis describes *what* the system should do**, while **design describes *how* the system will achieve those goals.** This difference stems from their respective focuses: analysis is **problem-oriented**, whereas design is **solution-oriented**.\n\n**Analysis** is the investigative phase focused on understanding the problem domain and defining the requirements. Software analysis involves thoroughly understanding what the system needs to accomplish, independent of any specific implementation details. For example, in a new application, analysis determines *what* features users need (e.g., \"the system must allow users to log in and view their transaction history\"). This phase is typically performed before design and implementation. Analysis modeling uses structured forms, such as diagrams and models, to visualize these requirements, reducing ambiguity and acting as a crucial bridge between stakeholder needs and the eventual architecture.\n\n**Design**, conversely, takes the requirements established during analysis and focuses on creating the blueprint for the solution. It addresses the practical implementation details\u2014the structure, components, interfaces, and algorithms necessary to fulfill the defined requirements. For instance, if the requirement is to allow login, the design phase determines *how* that will be achieved (e.g., specifying the database schema, defining the class structure for user authentication, and detailing the flow of data between modules).\n\nWhile closely related, it is important to distinguish analysis from higher-level concepts like architecture and design. Software **architecture** deals with the high-level organization of the entire system (the major structural decisions), whereas **design** focuses on the internal details of individual components within that structure. In summary, analysis sets the goals, and design constructs the path to reach those goals.",
+      "contexts": [
+        {
+          "text": "Analysis vs Design\n\u2022 Analysis describes what the system should do.\n\u2022 Design describes how the system will do it.\n\u2022 Analysis is problem-oriented, design is \nsolution-oriented.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 8,
+          "file_type": "pdf",
+          "chunk_id": 8,
+          "score": 0.5031420588493347
+        },
+        {
+          "text": "Role of Analysis Modeling\n\u2022 Analysis modeling is concerned with \nunderstanding WHAT the system should do, \nindependent of implementation.\n\u2022 It represents user requirements in a \nstructured, visual form to reduce ambiguity.\n\u2022 Models act as a bridge between requirements \nand architecture.\n\u2022 They support early evaluation of design \nalternatives.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 32,
+          "score": 0.8070586323738098
+        },
+        {
+          "text": "Software Analysis \u2013 Definition\n\u2022 Software analysis is the activity of \nunderstanding and defining what the system \nshould do.\n\u2022 It focuses on the problem domain rather than \nthe solution.\n\u2022 Analysis is performed before design and \nimplementation.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 6,
+          "file_type": "pdf",
+          "chunk_id": 6,
+          "score": 0.8288227319717407
+        },
+        {
+          "text": "Analysis Modeling\n\u2022 Analysis modeling represents system \nrequirements using diagrams and models.\n\u2022 It helps visualize system behavior and data \nflow.\n\u2022 Models serve as communication tools \nbetween stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 9,
+          "score": 0.928645133972168
+        },
+        {
+          "text": "Architecture vs Design\n\u25cfSoftware architecture and software design are \nclosely related but distinct concepts.\n\u25cfArchitecture deals with high-level system \norganization, while design focuses on the \ninternal details of individual components.\n\u25cfFor example, deciding to use a microservices \narchitecture is an architectural decision, while \ndesigning classes inside a service is a design \nactivity.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 17,
+          "score": 1.0278286933898926
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.14102564102564102,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately captures the core difference between analysis (what the system should do, problem-oriented) and design (how the system will do it, solution-oriented), fully covering the reference answer."
+    },
+    {
+      "id": "q018",
+      "question": "What is a Data Flow Diagram (DFD)?",
+      "gold_answer": "A DFD models the flow of information through a system, showing how data is transformed by processes and stored in data stores; it focuses on logical data movement, not control flow or timing.",
+      "predicted_answer": "## Data Flow Diagram (DFD): A Detailed Summary\n\nA **Data Flow Diagram (DFD)** is a graphical representation that models the flow of information through a system. Its primary purpose is to illustrate how data is transformed by various processes and where that data is stored within the system. Crucially, DFDs focus exclusively on the *logical* movement of data, deliberately omitting details about control flow or the timing of operations.\n\nThe fundamental element of a DFD is the **Data Flow**, which represents the movement of information between different components. These flows are visually depicted using labeled arrows, and every data flow must originate from or terminate at a process.\n\nDFDs are typically developed in hierarchical levels to manage the complexity of large systems:\n\n1. **Context Diagram (Level 0):** This is the highest level, providing a very high-level overview of the entire system. It shows the system as a single process interacting with external entities (sources or destinations).\n2. **Level-1 DFD:** This diagram decomposes the main system from the Context Diagram into its major functional sub-processes. It details the internal data flows and the primary data stores involved in the system.\n3. **Level-2 DFD:** This level involves further decomposition of a specific process identified in the Level-1 DFD. It drills down into the internal workings of a complex process, showing more granular data flows and associated data stores within that specific functional unit.\n\n**Implications:** DFDs are invaluable tools for system analysis, design, and communication. They help stakeholders visualize the entire information lifecycle, identify bottlenecks, understand dependencies between components, and facilitate the transition from a high-level business requirement to a detailed system design.",
+      "contexts": [
+        {
+          "text": "What is a Data Flow Diagram \n(DFD)?\n\u2022 A Data Flow Diagram models the flow of \ninformation through a system.\n\u2022 It shows how data is transformed by processes \nand stored in data stores.\n\u2022 DFDs focus on logical data movement, not \ncontrol flow or timing.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 35,
+          "score": 0.2660245895385742
+        },
+        {
+          "text": "DFD Element: Data Flow\n\u2022 A data flow represents the movement of \ninformation between components.\n\u2022 Data flows are shown as labeled arrows.\n\u2022 Data must always flow to or from a process.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 40,
+          "score": 0.2851307988166809
+        },
+        {
+          "text": "Levels of Data Flow Diagrams\n\u2022 DFDs are developed in multiple levels to \nmanage complexity.\n\u2022 Each level provides increasing detail.\n\u2022 The main levels are Context Diagram and \nLevel-1 DFD.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 13,
+          "file_type": "pdf",
+          "chunk_id": 44,
+          "score": 0.33579951524734497
+        },
+        {
+          "text": "Level 1 Data Flow Diagram\n\u2022 A Level 1 DFD decomposes the system into \nmajor sub-processes.\n\u2022 It shows internal data flows and data stores.\n\u2022 It provides a more detailed functional view.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 16,
+          "file_type": "pdf",
+          "chunk_id": 47,
+          "score": 0.4455961287021637
+        },
+        {
+          "text": "Level\u20132 DFD\n\u2022 A Level\u20132 Data Flow Diagram is a further \ndecomposition of a Level\u20131 DFD process.\n\u2022 It shows the internal working of a single \nprocess in greater detail.\n\u2022 Level\u20132 DFDs are used when Level\u20131 \nprocesses are complex.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 17,
+          "file_type": "pdf",
+          "chunk_id": 48,
+          "score": 0.5160786509513855
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.2012987012987013,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer is factually correct and provides a comprehensive explanation of what a DFD is, covering its focus (logical data movement), key components (data flows, processes, data stores), and the hierarchical levels used in their development."
+    },
+    {
+      "id": "q019",
+      "question": "What are the four basic elements used in a DFD?",
+      "gold_answer": "The four basic elements are process, data flow, data store, and external entity.",
+      "predicted_answer": "## The Four Basic Elements of a Data Flow Diagram (DFD)\n\nData Flow Diagrams (DFDs) are a fundamental tool used to visualize and understand the flow of information within a system from a data perspective. They rely on just four basic, standardized symbols to represent the system's components and interactions, ensuring clarity and consistency for all stakeholders.\n\nThe four essential elements are:\n\n**1. Process:**\nA process represents a transformation or manipulation of data. It is an action performed by the system to convert input data into output data.\n* **Example:** Calculating an invoice total, validating customer input, or generating a report.\n* **Implication:** Processes are the core activities that define *what* the system does.\n\n**2. Data Flow:**\nData flow represents the movement of information between different components within the system. It is depicted as a labeled arrow showing the direction of the data.\n* **Example:** The flow of \"Order Details\" from the \"Order Entry Process\" to the \"Inventory File.\"\n* **Implication:** This element shows the communication pathways and dependencies between other elements.\n\n**3. Data Store:**\nA data store represents a repository or a place where data is held for storage and later retrieval. This can represent physical files, databases, spreadsheets, or any persistent storage location.\n* **Example:** A \"Customer Database\" file or an \"Inventory Table.\"\n* **Implication:** It highlights where the system's information resides.\n\n**4. External Entity (or Terminator):**\nAn external entity represents a source or destination of data that exists *outside* the defined system boundary. These are the sources or consumers of the data.\n* **Example:** A \"Customer\" entering an order, a \"Supplier\" sending shipment details, or an external payment gateway.\n* **Implication:** External entities define the scope and boundaries of the system being modeled.\n\nBy using these four elements\u2014Processes, Data Flows, Data Stores, and External Entities\u2014DFDs allow analysts to effectively map out system functionality, identify data dependencies, and communicate complex system logic clearly to both technical developers and non-technical users.",
+      "contexts": [
+        {
+          "text": "Basic DFD Notation\n\u2022 DFDs are constructed using only four basic \nsymbols.\n\u2022 These symbols have simple rules, making DFDs \neasy to learn and use.\n\u2022 Consistency of notation is essential for correct \ninterpretation.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 6,
+          "file_type": "pdf",
+          "chunk_id": 37,
+          "score": 0.6940685510635376
+        },
+        {
+          "text": "DFD Element: Data Flow\n\u2022 A data flow represents the movement of \ninformation between components.\n\u2022 Data flows are shown as labeled arrows.\n\u2022 Data must always flow to or from a process.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 40,
+          "score": 0.7559307813644409
+        },
+        {
+          "text": "DFD Element: Data Store\n\u2022 A data store represents a repository where \ndata is stored for later use.\n\u2022 It may represent a file, database, or physical \nstorage.\n\u2022 Each data store must have at least one input \nand one output.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 11,
+          "file_type": "pdf",
+          "chunk_id": 42,
+          "score": 0.857326328754425
+        },
+        {
+          "text": "Purpose of DFDs\n\u2022 To understand system functionality from a \ndata perspective.\n\u2022 To identify major system processes and data \ndependencies.\n\u2022 To support communication with both technical \nand non-technical stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 36,
+          "score": 0.8645408153533936
+        },
+        {
+          "text": "DFD Element: External Entity\n\u2022 An external entity represents a source or \ndestination of data outside the system.\n\u2022 External entities define the system boundary.\n\u2022 Examples include users, customers, suppliers, \nor external systems.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 12,
+          "file_type": "pdf",
+          "chunk_id": 43,
+          "score": 0.9254343509674072
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.07854984894259817,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately identifies and thoroughly describes the four basic elements of a DFD (Process, Data Flow, Data Store, and External Entity), perfectly matching the reference answer."
+    },
+    {
+      "id": "q020",
+      "question": "What does a process represent in a DFD?",
+      "gold_answer": "A process represents an activity that transforms input data into output data; it exists only if data is changed or manipulated and is placed inside the system boundary.",
+      "predicted_answer": "## What Does a Process Represent in a DFD?\n\nIn a Data Flow Diagram (DFD), a **process** is a fundamental element that represents an **activity or transformation** within a system. Essentially, a process signifies a step where input data is taken and manipulated to produce output data. The core principle is that a process only exists if there is a change or manipulation of the data being handled; if data simply moves without alteration, it is represented by a data flow, not a process.\n\nKey characteristics of a DFD process include:\n\n1. **Transformation:** A process takes input data (from other processes or external entities) and transforms it into meaningful output data.\n2. **Existence Condition:** A process must involve a change or manipulation of the data; otherwise, it is redundant in the diagram.\n3. **Boundary:** All processes are situated strictly *inside* the defined boundary of the system being modeled.\n\n**Example:** Consider an online order system. A process might be \"Calculate Total Price\" (input: item list and quantities; output: total cost). Another example could be \"Verify Payment Status\" (input: payment details; output: payment confirmation).\n\nProcesses are crucial for understanding *what* the system does, rather than just *how* it is implemented. They help break down complex system functionality into manageable, logical steps. For more detailed analysis of complex processes, DFDs utilize **Level-2 DFDs**, which decompose a single Level-1 process to show its internal working in greater detail.\n\nUltimately, the purpose of modeling these processes is to provide a data-centric view of the system's functionality, clearly identifying major operational steps and the dependencies between them for both technical and non-technical stakeholders.",
+      "contexts": [
+        {
+          "text": "DFD Element: Process (Definition)\n\u2022 A process represents an activity that \ntransforms input data into output data.\n\u2022 A process exists only if data is changed or \nmanipulated.\n\u2022 Processes are always placed inside the system \nboundary.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 38,
+          "score": 0.2655508518218994
+        },
+        {
+          "text": "DFD Element: Data Flow\n\u2022 A data flow represents the movement of \ninformation between components.\n\u2022 Data flows are shown as labeled arrows.\n\u2022 Data must always flow to or from a process.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 40,
+          "score": 0.6054750680923462
+        },
+        {
+          "text": "Level\u20132 DFD\n\u2022 A Level\u20132 Data Flow Diagram is a further \ndecomposition of a Level\u20131 DFD process.\n\u2022 It shows the internal working of a single \nprocess in greater detail.\n\u2022 Level\u20132 DFDs are used when Level\u20131 \nprocesses are complex.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 17,
+          "file_type": "pdf",
+          "chunk_id": 48,
+          "score": 0.6139723062515259
+        },
+        {
+          "text": "Purpose of DFDs\n\u2022 To understand system functionality from a \ndata perspective.\n\u2022 To identify major system processes and data \ndependencies.\n\u2022 To support communication with both technical \nand non-technical stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 36,
+          "score": 0.620538055896759
+        },
+        {
+          "text": "Common Mistakes in DFDs\n\u2022 Including implementation details.\n\u2022 Violating balancing rules.\n\u2022 Using incorrect process names.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 29,
+          "file_type": "pdf",
+          "chunk_id": 59,
+          "score": 0.6514559984207153
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.17391304347826086,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately and comprehensively explains what a process represents in a DFD, covering the transformation aspect, the condition for existence (data change), placement within boundaries, and provides relevant examples, fully aligning with the reference answer."
+    },
+    {
+      "id": "q021",
+      "question": "What are the rules for data flows in a DFD?",
+      "gold_answer": "Data cannot flow directly between two data stores or between two external entities, and each data flow must be named using a noun or noun phrase.",
+      "predicted_answer": "## Rules for Data Flows in a Data Flow Diagram (DFD)\n\nData flows are the fundamental elements in a Data Flow Diagram (DFD), representing the **movement of information** between different components within a system. The primary rule governing data flow is that **data must always flow to or from a process**. This establishes the core relationship: processes act upon data, transforming it as it moves.\n\nData flows are visually represented using **labeled arrows**, where the label specifies the type of data being transferred (e.g., \"Customer Order,\" \"Invoice Details\"). This labeling is crucial for understanding what information is moving and where it is going.\n\n**Key Implications:**\n\n1. **Process Dependency:** Every data flow must be connected to at least one process, indicating that a process either generates the data or consumes it. For example, if a \"Payment Request\" flows from the \"Order Entry Process\" to the \"Payment Processing Process,\" this clearly defines the dependency.\n2. **Logical Focus:** DFDs focus purely on **logical data movement**, ignoring control flow (the sequence of operations) and timing. The rules emphasize *what* data moves, not *how* the system executes those movements.\n\n**Examples:**\n\nConsider a simple e-commerce system: A data flow labeled \"Product Details\" would move from the \"Inventory Database\" to the \"Display Information Process.\" Similarly, a data flow labeled \"Customer Payment\" would move from the \"Order Processing Process\" to the \"Payment Gateway Process.\"\n\n**Notation and Consistency:**\n\nDFDs rely on a limited set of basic symbols. Maintaining **consistency in notation**\u2014using the same conventions for labeling and connecting flows across all levels (like the Context Diagram and Level-1 DFD)\u2014is essential for ensuring that the diagram accurately reflects the system's logical structure and is correctly interpreted by stakeholders.",
+      "contexts": [
+        {
+          "text": "DFD Element: Data Flow\n\u2022 A data flow represents the movement of \ninformation between components.\n\u2022 Data flows are shown as labeled arrows.\n\u2022 Data must always flow to or from a process.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 9,
+          "file_type": "pdf",
+          "chunk_id": 40,
+          "score": 0.3711075782775879
+        },
+        {
+          "text": "What is a Data Flow Diagram \n(DFD)?\n\u2022 A Data Flow Diagram models the flow of \ninformation through a system.\n\u2022 It shows how data is transformed by processes \nand stored in data stores.\n\u2022 DFDs focus on logical data movement, not \ncontrol flow or timing.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 4,
+          "file_type": "pdf",
+          "chunk_id": 35,
+          "score": 0.566439151763916
+        },
+        {
+          "text": "Levels of Data Flow Diagrams\n\u2022 DFDs are developed in multiple levels to \nmanage complexity.\n\u2022 Each level provides increasing detail.\n\u2022 The main levels are Context Diagram and \nLevel-1 DFD.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 13,
+          "file_type": "pdf",
+          "chunk_id": 44,
+          "score": 0.6085825562477112
+        },
+        {
+          "text": "Level 1 Data Flow Diagram\n\u2022 A Level 1 DFD decomposes the system into \nmajor sub-processes.\n\u2022 It shows internal data flows and data stores.\n\u2022 It provides a more detailed functional view.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 16,
+          "file_type": "pdf",
+          "chunk_id": 47,
+          "score": 0.6458244323730469
+        },
+        {
+          "text": "Basic DFD Notation\n\u2022 DFDs are constructed using only four basic \nsymbols.\n\u2022 These symbols have simple rules, making DFDs \neasy to learn and use.\n\u2022 Consistency of notation is essential for correct \ninterpretation.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 6,
+          "file_type": "pdf",
+          "chunk_id": 37,
+          "score": 0.661040723323822
+        }
+      ],
+      "retrieval_rank": null,
+      "hit_at_1": false,
+      "hit_at_k": false,
+      "reciprocal_rank": 0.0,
+      "token_f1": 0.08414239482200647,
+      "judge_score": 0.3,
+      "judge_reason": "The predicted answer does not accurately reflect the rules stated in the reference answer. The reference answer provides very specific constraints ('Data cannot flow directly between two data stores or between two external entities, and each data flow must be named using a noun or noun phrase'), which are completely missed by the predicted answer. The predicted answer focuses more on the general concept of data flows (movement between processes) rather than the specific structural rules requested."
+    },
+    {
+      "id": "q022",
+      "question": "What is a context diagram?",
+      "gold_answer": "A context diagram is a Level 0 DFD that represents the entire system as a single process, shows all external entities and major data flows, and defines the system's scope and boundary.",
+      "predicted_answer": "## What is a Context Diagram?\n\nA **Context Diagram**, often referred to as a Level 0 Data Flow Diagram (DFD), is the highest-level view of a system. Its primary purpose is to clearly define the **scope and boundaries** of the entire system by illustrating what exists *inside* the system and how it interacts with the *outside world*.\n\n**Key Components and Function:**\n\n1. **System as a Single Process:** The context diagram treats the entire system being analyzed as one single, overarching process bubble.\n2. **External Entities:** It identifies all external entities (people, organizations, other systems) that interact with the system. These are shown as rectangles or squares outside the main system boundary.\n3. **Data Flows:** It depicts the major data flows\u2014the information moving between these external entities and the central system.\n\n**Implications and Purpose:**\n\nThe context diagram serves several critical functions:\n\n* **Defining Scope:** It establishes a clear boundary, ensuring all stakeholders agree on what is included in the system being modeled.\n* **Identifying Interfaces:** It explicitly identifies all external interfaces and interactions, which is crucial for understanding system requirements.\n* **Stakeholder Agreement:** It acts as a foundational communication tool to establish a shared understanding among developers, analysts, and end-users regarding the system's context.\n\n**Example:** If modeling an online bookstore, the context diagram would show external entities like \"Customers\" (sending orders) and \"Payment Gateway\" (receiving payment), with data flows indicating \"Order Details\" going from Customers to the system and \"Payment Confirmation\" flowing back.\n\nIn essence, the context diagram provides a high-level overview, setting the stage for more detailed analysis (like Level-1 DFDs) that will delve into the internal processes of the system.",
+      "contexts": [
+        {
+          "text": "Purpose of Context Diagram\n\u2022 To clearly define what is inside and outside the \nsystem.\n\u2022 To identify external interfaces.\n\u2022 To establish agreement with stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 15,
+          "file_type": "pdf",
+          "chunk_id": 46,
+          "score": 0.3945690393447876
+        },
+        {
+          "text": "Context Diagram (Level 0 DFD)\n\u2022 A context diagram represents the entire \nsystem as a single process.\n\u2022 It shows all external entities and major data \nflows.\n\u2022 It defines the scope and boundary of the \nsystem.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 14,
+          "file_type": "pdf",
+          "chunk_id": 45,
+          "score": 0.41456878185272217
+        },
+        {
+          "text": "Levels of Data Flow Diagrams\n\u2022 DFDs are developed in multiple levels to \nmanage complexity.\n\u2022 Each level provides increasing detail.\n\u2022 The main levels are Context Diagram and \nLevel-1 DFD.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 13,
+          "file_type": "pdf",
+          "chunk_id": 44,
+          "score": 0.9992023706436157
+        },
+        {
+          "text": "Traditional Analysis Models\n\u2022 Structured analysis uses graphical models to \nrepresent system behavior.\n\u2022 The most widely used models are Data Flow \nDiagrams (DFDs) and Entity Relationship \nDiagrams (ERDs).\n\u2022 This lecture focuses on DFDs as a primary \nfunctional modeling technique.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 34,
+          "score": 1.0555107593536377
+        },
+        {
+          "text": "Configurations and Topology\n\u25cfA configuration represents the overall \narrangement of components and connectors \nin a system.\n\u25cfTopology refers to the structural layout, such \nas linear, layered, or network-based \narrangements.\n\u25cfConfigurations help in analyzing compatibility, \nperformance, and scalability.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 16,
+          "file_type": "pdf",
+          "chunk_id": 28,
+          "score": 1.1441246271133423
+        }
+      ],
+      "retrieval_rank": 2,
+      "hit_at_1": false,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.5,
+      "token_f1": 0.19607843137254902,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer is highly accurate, comprehensive, and directly addresses all aspects mentioned in the reference answer. It correctly defines what a context diagram is (Level 0 DFD), its components (system as a single process, external entities, data flows), and its purpose (defining scope and boundaries)."
+    },
+    {
+      "id": "q023",
+      "question": "What is balancing in DFDs?",
+      "gold_answer": "Balancing ensures consistency between DFD levels: all inputs and outputs of a process must appear unchanged in its decomposition, preventing loss or creation of data.",
+      "predicted_answer": "## Balancing in Data Flow Diagrams (DFDs)\n\nBalancing in Data Flow Diagrams (DFDs) is a crucial principle that ensures **consistency and accuracy** across different levels of the diagram, particularly when decomposing a system into higher-level processes. Essentially, balancing mandates that the data inputs and outputs of any process must remain identical, regardless of how detailed the decomposition becomes.\n\n**Key Concepts:**\n\nThe core objective of balancing is to ensure that the decomposition of a process does not result in the loss or creation of data. If a high-level process is broken down into lower-level processes (decomposition), every input and output flowing into and out of those lower-level components must perfectly match the flow defined at the higher level. This maintains data integrity throughout the system model.\n\n**Implications and Purpose:**\n\nThe primary implication of proper balancing is the creation of a reliable, traceable, and understandable system view. DFDs serve the purpose of understanding system functionality from a **data perspective**, identifying major processes, and mapping data dependencies for both technical and non-technical stakeholders. Without balancing, the diagram becomes misleading, as the lower levels might describe operations that contradict the overall system flow.\n\n**Common Mistakes:**\n\nMistakes often arise when analysts:\n1. Include unnecessary implementation details within the DFD structure.\n2. Violate the fundamental balancing rules during decomposition.\n3. Use inconsistent or incorrect naming conventions for processes.\n\n**Rules for Decomposition (e.g., Level-2):**\n\nWhen moving from a Level-1 DFD to a Level-2 DFD, strict rules must be followed: only one Level-1 process should be expanded at a time; process numbering must strictly follow the established hierarchy; and no new external entities should be introduced during this expansion. Maintaining perfect balancing with the parent level is non-negotiable for accurate modeling.",
+      "contexts": [
+        {
+          "text": "Balancing in DFDs\n\u2022 Balancing ensures consistency between \ndifferent levels of DFDs.\n\u2022 All inputs and outputs of a process must \nappear unchanged in its decomposition.\n\u2022 Balancing prevents loss or creation of data.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 19,
+          "file_type": "pdf",
+          "chunk_id": 50,
+          "score": 0.2943350076675415
+        },
+        {
+          "text": "Common Mistakes in DFDs\n\u2022 Including implementation details.\n\u2022 Violating balancing rules.\n\u2022 Using incorrect process names.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 29,
+          "file_type": "pdf",
+          "chunk_id": 59,
+          "score": 0.7168319225311279
+        },
+        {
+          "text": "Purpose of DFDs\n\u2022 To understand system functionality from a \ndata perspective.\n\u2022 To identify major system processes and data \ndependencies.\n\u2022 To support communication with both technical \nand non-technical stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 36,
+          "score": 0.8468741774559021
+        },
+        {
+          "text": "Rules for Level\u20132 DFD\n\u2022 Only one Level\u20131 process is expanded.\n\u2022 Process numbering must follow hierarchy.\n\u2022 No new external entities are introduced.\n\u2022 Balancing with Level\u20131 DFD must be \nmaintained.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 18,
+          "file_type": "pdf",
+          "chunk_id": 49,
+          "score": 0.874713659286499
+        },
+        {
+          "text": "Level 1 DFD \u2013 Case Study",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 27,
+          "file_type": "pdf",
+          "chunk_id": 57,
+          "score": 0.9212926626205444
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.11949685534591194,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately defines balancing in DFDs, explains its purpose (consistency and accuracy), details the implications, lists common mistakes, and outlines the rules for decomposition, fully covering the information provided in the reference answer."
+    },
+    {
+      "id": "q024",
+      "question": "What are the rules for a Level-2 DFD?",
+      "gold_answer": "Only one Level-1 process is expanded; process numbering must follow the hierarchy; no new external entities are introduced; and balancing with the Level-1 DFD must be maintained.",
+      "predicted_answer": "## Rules for a Level-2 Data Flow Diagram (DFD)\n\nA Level-2 Data Flow Diagram (DFD) serves as a crucial step in managing the complexity of a system by providing a detailed breakdown of a specific process identified in the higher-level diagram. The rules governing its creation ensure that this decomposition is logical, traceable, and maintains the integrity of the overall system view.\n\n**Key Rules and Principles:**\n\n1. **Single Process Expansion:** The most fundamental rule is that **only one Level-1 process should be expanded** into a Level-2 DFD at any given time. This focuses the analysis and prevents overwhelming the viewer with excessive detail simultaneously.\n2. **Hierarchical Numbering:** Process numbering must strictly follow the established hierarchy. If a Level-1 process is numbered P1, its sub-processes in the Level-2 diagram should be logically numbered sequentially (e.g., P1.1, P1.2). This ensures clear traceability back to the parent process.\n3. **No New External Entities:** A critical constraint is that **no new external entities** (sources or destinations outside the system boundary) should be introduced in the Level-2 diagram. The focus remains strictly on the internal workings of the selected Level-1 process.\n4. **Balancing Maintenance:** The Level-2 DFD must maintain **balancing with the parent Level-1 DFD**. This means that all data flows entering and leaving the expanded Level-1 process must be accounted for and correctly reflected in the Level-2 decomposition, ensuring data integrity across the diagram levels.\n\n**Context and Implications:**\n\nA Level-2 DFD is essentially a **further decomposition of a single Level-1 process**, illustrating its internal working in greater detail. It is specifically employed when the Level-1 processes are identified as complex and require deeper investigation.\n\n**Example Implication:** If the Level-1 DFD shows a process \"Process 3: Order Fulfillment,\" the Level-2 DFD would focus solely on detailing *how* that fulfillment occurs\u2014breaking down steps like order validation, inventory check, payment processing, etc., without introducing new external systems.\n\nIn summary, the rules ensure that DFDs are used effectively as a tool for **managing complexity** by providing increasing levels of detail (Context $\\rightarrow$ Level-1 $\\rightarrow$ Level-2), ensuring that the system's logic remains coherent and traceable throughout the design process",
+      "contexts": [
+        {
+          "text": "Level 2 DFD \u2013 Case Study",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 28,
+          "file_type": "pdf",
+          "chunk_id": 58,
+          "score": 0.3435588777065277
+        },
+        {
+          "text": "Rules for Level\u20132 DFD\n\u2022 Only one Level\u20131 process is expanded.\n\u2022 Process numbering must follow hierarchy.\n\u2022 No new external entities are introduced.\n\u2022 Balancing with Level\u20131 DFD must be \nmaintained.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 18,
+          "file_type": "pdf",
+          "chunk_id": 49,
+          "score": 0.46599090099334717
+        },
+        {
+          "text": "Level 1 DFD \u2013 Case Study",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 27,
+          "file_type": "pdf",
+          "chunk_id": 57,
+          "score": 0.4975382387638092
+        },
+        {
+          "text": "Level\u20132 DFD\n\u2022 A Level\u20132 Data Flow Diagram is a further \ndecomposition of a Level\u20131 DFD process.\n\u2022 It shows the internal working of a single \nprocess in greater detail.\n\u2022 Level\u20132 DFDs are used when Level\u20131 \nprocesses are complex.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 17,
+          "file_type": "pdf",
+          "chunk_id": 48,
+          "score": 0.619410514831543
+        },
+        {
+          "text": "Levels of Data Flow Diagrams\n\u2022 DFDs are developed in multiple levels to \nmanage complexity.\n\u2022 Each level provides increasing detail.\n\u2022 The main levels are Context Diagram and \nLevel-1 DFD.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 13,
+          "file_type": "pdf",
+          "chunk_id": 44,
+          "score": 0.8085604310035706
+        }
+      ],
+      "retrieval_rank": 2,
+      "hit_at_1": false,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.5,
+      "token_f1": 0.1386138613861386,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately captures all four key rules mentioned in the reference answer: single process expansion, hierarchical numbering, no new external entities, and maintaining balancing with the Level-1 DFD."
+    },
+    {
+      "id": "q025",
+      "question": "Who created Python and when was it first released?",
+      "gold_answer": "Python was created by Guido van Rossum and first released in 1991.",
+      "predicted_answer": "## Summary: The Creation and Impact of Python\n\nPython is a highly influential, high-level, interpreted programming language celebrated for its exceptional **simplicity and readability**. It was created by **Guido van Rossum**, who began its development in the late 1980s. Python was first officially released in **1991**.\n\n**Key Features and Implications:**\nThe language's design philosophy emphasizes code clarity, making it significantly easier for beginners to learn and use compared to many other languages. Its core strengths include:\n* **Readability:** The syntax closely resembles plain English, reducing the cognitive load for programmers.\n* **Extensive Standard Library:** Python comes with a vast collection of pre-written modules, saving developers significant time.\n* **Cross-platform Compatibility:** Python code can run seamlessly across various operating systems (Windows, macOS, Linux).\n* **Strong Community Support:** A large and active global community ensures continuous development, support, and the creation of numerous libraries.\n\n**Applications:**\nDue to its versatility, Python has rapidly become one of the most popular languages globally. It is extensively used across numerous high-growth fields, including:\n* **Web Development** (using frameworks like Django and Flask)\n* **Data Science and Analytics** (with libraries like Pandas and NumPy)\n* **Artificial Intelligence (AI)** and **Machine Learning (ML)**\n* **Automation** tasks.\n\nIn essence, Python\u2019s combination of accessible syntax and powerful libraries has positioned it as an indispensable tool for solving complex computational problems across nearly every industry.",
+      "contexts": [
+        {
+          "text": "Python Programming Introduction\n\nPython is a high-level, interpreted programming language known for its simplicity and readability.\nCreated by Guido van Rossum and first released in 1991, Python has become one of the most popular\nprogramming languages in the world.\n\nKey Features:\n- Easy to learn and use\n- Extensive standard library\n- Cross-platform compatibility\n- Strong community support\n\nPython is widely used in web development, data science, artificial intelligence, and automation.",
+          "source": "/home/barely_ok/multiRAG/data/text_files/python_intro.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 71,
+          "score": 0.5595318675041199
+        },
+        {
+          "text": "23 October 2023 4\nSome common medical devices comprised of biomaterials.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 65,
+          "score": 1.6083221435546875
+        },
+        {
+          "text": "Module 3: \nModern Engineering Materials\nCrystal structure, Structure of materials, Metallic glasses, Liquid\nCrystals, Shape memory alloy and Biomaterials, Properties of materials,\nTransforming materials, Structure and transformation of materials,\nComposite materials and smart materials, Engineering applications of\nmaterials.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 0,
+          "file_type": "pdf",
+          "chunk_id": 62,
+          "score": 1.7002606391906738
+        },
+        {
+          "text": "23 October 2023 8\nPolymeric Biomaterials\n\u2022 Used for making cardiovascular devices and for replacement and\naugmentation of various soft tissues.\n\u2022 vascular grafts, heart valves, artificial hearts, breast implants, contact\nlenses etc.\n\u2022 Biodegradable polymers are used for sutures, controlled drug delivery,\ntissue engineering, and facture fixation.\n\u2022 Compared with metals and ceramics, polymers have much lower strengths\nand moduli but they can be deformed to a greater extent before failure.\n\u2022 Polymers are generally not used in biomedical applications that bear loads\n(such as body weight).\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 69,
+          "score": 1.7004808187484741
+        },
+        {
+          "text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn and improve\nfrom experience without being explicitly programmed. It focuses on developing computer programs\nthat can access data and use it to learn for themselves.\n\nTypes of Machine Learning:\n1. Supervised Learning: Learning with labeled data\n2. Unsupervised Learning: Finding patterns in unlabeled data\n3. Reinforcement Learning: Learning through rewards and penalties\n\nApplications include image recognition, speech processing, and recommendation systems",
+          "source": "/home/barely_ok/multiRAG/data/text_files/machine_learning.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 72,
+          "score": 1.7994581460952759
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.10300429184549356,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately states who created Python (Guido van Rossum) and when it was first released (1991), fully covering the information provided in the reference answer."
+    },
+    {
+      "id": "q026",
+      "question": "What are the key features of Python?",
+      "gold_answer": "Key features include being easy to learn and use, an extensive standard library, cross-platform compatibility, and strong community support.",
+      "predicted_answer": "## Key Features of Python: A Detailed Summary\n\nPython is a highly popular, high-level, and interpreted programming language renowned for its exceptional **simplicity and readability**. Created by Guido van Rossum and first released in 1991, it has rapidly gained global traction due to its accessible syntax, which allows programmers to focus more on solving problems rather than managing complex syntax.\n\n**Core Features:**\n\n* **Easy to Learn and Use (Readability):** Python\u2019s syntax closely resembles plain English, making it very beginner-friendly. This low barrier to entry accelerates the learning curve for new programmers.\n* **Extensive Standard Library:** Python comes with a vast collection of pre-written modules and functions, meaning developers don't need to write everything from scratch. For instance, handling file operations or network communication is often simplified by built-in libraries.\n* **Cross-Platform Compatibility:** Python code can run seamlessly across various operating systems, including Windows, macOS, and Linux, offering maximum flexibility for deployment.\n* **Strong Community Support:** Python boasts a massive and active global community. This results in abundant documentation, readily available tutorials, and robust support from developers worldwide.\n\n**Implications and Applications:**\n\nThese features make Python an incredibly versatile tool. It is the backbone for numerous high-demand fields:\n\n* **Web Development:** Frameworks like Django and Flask leverage Python for building dynamic web applications.\n* **Data Science & Machine Learning (ML):** Python dominates this sector due to powerful libraries such as NumPy, Pandas, and TensorFlow, enabling complex data analysis and AI development.\n* **Automation:** Its simplicity makes it ideal for writing scripts to automate repetitive tasks in business processes.\n\nIn essence, Python\u2019s combination of readability, extensive tools, and community support positions it as an indispensable language across the technological landscape.",
+      "contexts": [
+        {
+          "text": "Python Programming Introduction\n\nPython is a high-level, interpreted programming language known for its simplicity and readability.\nCreated by Guido van Rossum and first released in 1991, Python has become one of the most popular\nprogramming languages in the world.\n\nKey Features:\n- Easy to learn and use\n- Extensive standard library\n- Cross-platform compatibility\n- Strong community support\n\nPython is widely used in web development, data science, artificial intelligence, and automation.",
+          "source": "/home/barely_ok/multiRAG/data/text_files/python_intro.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 71,
+          "score": 0.6836322546005249
+        },
+        {
+          "text": "Example: Online Shopping System \n(Analysis View)\n\u2022 Identify external entities such as user and \npayment gateway.\n\u2022 Identify major processes such as order \nprocessing.\n\u2022 Identify data stores such as product and order \ndatabases.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 11,
+          "file_type": "pdf",
+          "chunk_id": 11,
+          "score": 1.3202080726623535
+        },
+        {
+          "text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn and improve\nfrom experience without being explicitly programmed. It focuses on developing computer programs\nthat can access data and use it to learn for themselves.\n\nTypes of Machine Learning:\n1. Supervised Learning: Learning with labeled data\n2. Unsupervised Learning: Finding patterns in unlabeled data\n3. Reinforcement Learning: Learning through rewards and penalties\n\nApplications include image recognition, speech processing, and recommendation systems",
+          "source": "/home/barely_ok/multiRAG/data/text_files/machine_learning.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 72,
+          "score": 1.4063475131988525
+        },
+        {
+          "text": "Traditional Analysis Models\n\u2022 Structured analysis uses graphical models to \nrepresent system behavior.\n\u2022 The most widely used models are Data Flow \nDiagrams (DFDs) and Entity Relationship \nDiagrams (ERDs).\n\u2022 This lecture focuses on DFDs as a primary \nfunctional modeling technique.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 34,
+          "score": 1.4459238052368164
+        },
+        {
+          "text": "Objectives of Software Analysis\n\u2022 Understand user requirements clearly.\n\u2022 Identify system boundaries and constraints.\n\u2022 Ensure correctness and completeness of \nrequirements.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 7,
+          "score": 1.4600298404693604
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.1212121212121212,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately captures all the key features mentioned in the reference answer (easy to learn/use, standard library, cross-platform compatibility, and community support) and expands upon them with relevant context, making it a very comprehensive response."
+    },
+    {
+      "id": "q027",
+      "question": "What is Python commonly used for?",
+      "gold_answer": "Python is widely used in web development, data science, artificial intelligence, and automation.",
+      "predicted_answer": "## What is Python Commonly Used For?\n\nPython is a highly versatile, high-level, interpreted programming language celebrated for its **simplicity and readability**. Created by Guido van Rossum, it has rapidly gained global popularity due to its ease of learning and extensive community support. Its core features\u2014including an extensive standard library, cross-platform compatibility, and strong community backing\u2014make it an excellent tool for a wide array of applications.\n\nPython's versatility allows it to be used across numerous high-demand fields. Key areas where Python excels include:\n\n1. **Web Development:** Frameworks like Django and Flask make Python ideal for building robust and scalable web applications.\n2. **Data Science and Analysis:** Python is the lingua franca for data manipulation, statistical analysis, and visualization, leveraging libraries such as Pandas and NumPy.\n3. **Artificial Intelligence (AI) and Machine Learning (ML):** Python is the dominant language in AI due to its rich ecosystem of ML libraries (like TensorFlow and PyTorch), enabling the development of intelligent systems that learn from data.\n4. **Automation and Scripting:** Its straightforward syntax makes it perfect for writing scripts to automate repetitive tasks, saving significant time in various professional settings.\n\n**Implications:** The ease of use means developers can focus more on solving complex problems rather than wrestling with complex syntax. This accessibility has fueled its adoption across industries. For instance, in data science, Python allows analysts to quickly process massive datasets and extract meaningful insights. In AI, it provides the necessary tools to build sophisticated models for tasks like image recognition or speech processing.\n\nIn essence, Python acts as a powerful bridge between human logic and computer execution, making it an indispensable tool for anyone involved in technology, data management, and automation.",
+      "contexts": [
+        {
+          "text": "Python Programming Introduction\n\nPython is a high-level, interpreted programming language known for its simplicity and readability.\nCreated by Guido van Rossum and first released in 1991, Python has become one of the most popular\nprogramming languages in the world.\n\nKey Features:\n- Easy to learn and use\n- Extensive standard library\n- Cross-platform compatibility\n- Strong community support\n\nPython is widely used in web development, data science, artificial intelligence, and automation.",
+          "source": "/home/barely_ok/multiRAG/data/text_files/python_intro.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 71,
+          "score": 0.4921743869781494
+        },
+        {
+          "text": "23 October 2023 8\nPolymeric Biomaterials\n\u2022 Used for making cardiovascular devices and for replacement and\naugmentation of various soft tissues.\n\u2022 vascular grafts, heart valves, artificial hearts, breast implants, contact\nlenses etc.\n\u2022 Biodegradable polymers are used for sutures, controlled drug delivery,\ntissue engineering, and facture fixation.\n\u2022 Compared with metals and ceramics, polymers have much lower strengths\nand moduli but they can be deformed to a greater extent before failure.\n\u2022 Polymers are generally not used in biomedical applications that bear loads\n(such as body weight).\nDrawbacks",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Biomaterials.pdf",
+          "page": 7,
+          "file_type": "pdf",
+          "chunk_id": 69,
+          "score": 1.501863718032837
+        },
+        {
+          "text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn and improve\nfrom experience without being explicitly programmed. It focuses on developing computer programs\nthat can access data and use it to learn for themselves.\n\nTypes of Machine Learning:\n1. Supervised Learning: Learning with labeled data\n2. Unsupervised Learning: Finding patterns in unlabeled data\n3. Reinforcement Learning: Learning through rewards and penalties\n\nApplications include image recognition, speech processing, and recommendation systems",
+          "source": "/home/barely_ok/multiRAG/data/text_files/machine_learning.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 72,
+          "score": 1.5307213068008423
+        },
+        {
+          "text": "Traditional Analysis Models\n\u2022 Structured analysis uses graphical models to \nrepresent system behavior.\n\u2022 The most widely used models are Data Flow \nDiagrams (DFDs) and Entity Relationship \nDiagrams (ERDs).\n\u2022 This lecture focuses on DFDs as a primary \nfunctional modeling technique.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 3,
+          "file_type": "pdf",
+          "chunk_id": 34,
+          "score": 1.5626766681671143
+        },
+        {
+          "text": "Purpose of Context Diagram\n\u2022 To clearly define what is inside and outside the \nsystem.\n\u2022 To identify external interfaces.\n\u2022 To establish agreement with stakeholders.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 15,
+          "file_type": "pdf",
+          "chunk_id": 46,
+          "score": 1.5630971193313599
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.08108108108108109,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer accurately covers the main uses of Python mentioned in the reference answer (web development, data science, AI, and automation) and provides much more detailed, contextually rich information."
+    },
+    {
+      "id": "q028",
+      "question": "What is machine learning?",
+      "gold_answer": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed.",
+      "predicted_answer": "## What is Machine Learning?\n\nMachine Learning (ML) is a crucial subset of Artificial Intelligence (AI) that empowers computer systems to **learn and improve from experience without being explicitly programmed**. Instead of relying on rigid, pre-defined rules, ML focuses on developing programs that can automatically access vast amounts of data, analyze it, and derive meaningful insights or make predictions. Essentially, the goal is to enable machines to recognize patterns and make decisions based on the data they are fed.\n\nThe core mechanism involves feeding data into an algorithm, allowing the system to build a model that can generalize knowledge from that data to new, unseen examples.\n\nThere are three primary types of machine learning:\n\n1. **Supervised Learning:** The system learns from **labeled data**, meaning the input data is paired with the correct output (e.g., showing an image and labeling it \"cat\").\n2. **Unsupervised Learning:** The system works with **unlabeled data** to discover hidden patterns, structures, or groupings within the data on its own (e.g., clustering similar customer behaviors).\n3. **Reinforcement Learning:** The system learns through **trial and error**, interacting with an environment and receiving rewards or penalties based on its actions, aiming to maximize cumulative rewards.\n\nThe implications of ML are vast, driving applications across numerous fields, including image recognition, natural language processing (speech processing), and sophisticated recommendation systems. For instance, an online shopping system uses ML to analyze user behavior and order data to predict future purchases.\n\nIn summary, machine learning bridges the gap between raw data and actionable intelligence, allowing computers to automate complex decision-making processes by learning directly from experience.",
+      "contexts": [
+        {
+          "text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn and improve\nfrom experience without being explicitly programmed. It focuses on developing computer programs\nthat can access data and use it to learn for themselves.\n\nTypes of Machine Learning:\n1. Supervised Learning: Learning with labeled data\n2. Unsupervised Learning: Finding patterns in unlabeled data\n3. Reinforcement Learning: Learning through rewards and penalties\n\nApplications include image recognition, speech processing, and recommendation systems",
+          "source": "/home/barely_ok/multiRAG/data/text_files/machine_learning.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 72,
+          "score": 0.5151315331459045
+        },
+        {
+          "text": "Example: Online Shopping System \n(Analysis View)\n\u2022 Identify external entities such as user and \npayment gateway.\n\u2022 Identify major processes such as order \nprocessing.\n\u2022 Identify data stores such as product and order \ndatabases.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 11,
+          "file_type": "pdf",
+          "chunk_id": 11,
+          "score": 1.4143931865692139
+        },
+        {
+          "text": "What is Software Modeling?\n\u2022 Software modeling is the process of creating \nabstract representations of a software system.\n\u2022 A model helps us understand, analyze, and \ncommunicate system behavior and structure \nbefore implementation.\n\u2022 Models reduce complexity by focusing only on \nrelevant aspects of the system.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 1,
+          "file_type": "pdf",
+          "chunk_id": 1,
+          "score": 1.4451930522918701
+        },
+        {
+          "text": "Why Software Modeling is Needed\n\u2022 Real-world software systems are complex and \ndifficult to understand as a whole.\n\u2022 Modeling helps identify errors, \ninconsistencies, and missing requirements \nearly.\n\u2022 Early modeling reduces development cost and \nrisk.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 2,
+          "score": 1.474797010421753
+        },
+        {
+          "text": "Example: Compiler Architecture\n\u25cfA compiler is a classic example used to explain \nsoftware architecture concepts.\n\u25cfIt consists of components such as scanner, \nparser, semantic analyzer, and code generator.\n\u25cfEach component performs a specific task and \npasses its output to the next component.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 18,
+          "file_type": "pdf",
+          "chunk_id": 29,
+          "score": 1.4830422401428223
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.1393728222996516,
+      "judge_score": 0.95,
+      "judge_reason": "The predicted answer is highly accurate, factually correct, and provides excellent coverage of the core concept of machine learning as described in the reference answer. It accurately defines ML, explains the mechanism, details the main types (Supervised, Unsupervised, Reinforcement), and provides relevant examples."
+    },
+    {
+      "id": "q029",
+      "question": "What are the three types of machine learning?",
+      "gold_answer": "The three types are supervised learning with labeled data, unsupervised learning that finds patterns in unlabeled data, and reinforcement learning through rewards and penalties.",
+      "predicted_answer": "## The Three Core Types of Machine Learning\n\nMachine learning (ML) is a field of Artificial Intelligence where systems learn patterns and make decisions directly from data, rather than relying on explicit programming. There are three primary categories of machine learning, distinguished by the nature of the data they use for training: Supervised Learning, Unsupervised Learning, and Reinforcement Learning.\n\n**1. Supervised Learning:**\nThis type of learning involves training a model on **labeled data**, meaning the input data is paired with the correct output (the \"answer\"). The goal is for the model to learn the mapping function from inputs to outputs.\n*   **Example:** Predicting house prices based on historical sales data, where each data point has an associated known price label.\n*   **Implication:** Used extensively for classification (predicting categories) and regression (predicting continuous values).\n\n**2. Unsupervised Learning:**\nIn contrast to supervised learning, unsupervised learning deals with **unlabeled data**. The system is tasked with exploring the data on its own to discover hidden patterns, structures, or groupings within the dataset without any pre-existing answers.\n*   **Example:** Clustering customer data to segment users into distinct groups based on purchasing behavior.\n*   **Implication:** Useful for exploratory data analysis and discovering inherent structures in complex datasets.\n\n**3. Reinforcement Learning (RL):**\nReinforcement learning involves an **agent** learning how to behave in an **environment** by interacting with it. The agent learns through trial-and-error, receiving **rewards** for desirable actions and **penalties** for undesirable ones, aiming to maximize its cumulative reward over time.\n*   **Example:** Training an AI to play a game (like Chess or Go) where it receives a reward for winning the game.\n*   **Implication:** Crucial for control systems, robotics, and decision-making processes in dynamic environments.\n\nThese three paradigms form the foundation of modern ML applications, enabling systems to handle everything from prediction and categorization to pattern discovery and autonomous decision-making.",
+      "contexts": [
+        {
+          "text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn and improve\nfrom experience without being explicitly programmed. It focuses on developing computer programs\nthat can access data and use it to learn for themselves.\n\nTypes of Machine Learning:\n1. Supervised Learning: Learning with labeled data\n2. Unsupervised Learning: Finding patterns in unlabeled data\n3. Reinforcement Learning: Learning through rewards and penalties\n\nApplications include image recognition, speech processing, and recommendation systems",
+          "source": "/home/barely_ok/multiRAG/data/text_files/machine_learning.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 72,
+          "score": 0.617110550403595
+        },
+        {
+          "text": "Example: Online Shopping System \n(Analysis View)\n\u2022 Identify external entities such as user and \npayment gateway.\n\u2022 Identify major processes such as order \nprocessing.\n\u2022 Identify data stores such as product and order \ndatabases.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 11,
+          "file_type": "pdf",
+          "chunk_id": 11,
+          "score": 1.1232080459594727
+        },
+        {
+          "text": "Types of Abstraction\n\u2022 Data abstraction focuses on what data is \nstored.\n\u2022 Functional abstraction focuses on what \noperations are performed.\n\u2022 Architectural abstraction focuses on system \nstructure.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 5,
+          "file_type": "pdf",
+          "chunk_id": 5,
+          "score": 1.36774742603302
+        },
+        {
+          "text": "Example: Compiler Architecture\n\u25cfA compiler is a classic example used to explain \nsoftware architecture concepts.\n\u25cfIt consists of components such as scanner, \nparser, semantic analyzer, and code generator.\n\u25cfEach component performs a specific task and \npasses its output to the next component.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 18,
+          "file_type": "pdf",
+          "chunk_id": 29,
+          "score": 1.4061893224716187
+        },
+        {
+          "text": "Need for Analysis Models\n\u2022 Natural language requirements are often \nincomplete, inconsistent, and ambiguous.\n\u2022 Models provide a common language between \nusers, analysts, and architects.\n\u2022 Early modeling reduces development cost by \nidentifying errors early.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 33,
+          "score": 1.415907859802246
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.13496932515337423,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately identifies and describes the three types of machine learning mentioned in the reference answer (supervised, unsupervised, and reinforcement learning) with appropriate detail."
+    },
+    {
+      "id": "q030",
+      "question": "What are some applications of machine learning?",
+      "gold_answer": "Applications include image recognition, speech processing, and recommendation systems.",
+      "predicted_answer": "## Applications of Machine Learning\n\nMachine Learning (ML) is a core subset of Artificial Intelligence (AI) where systems learn patterns and make decisions directly from data, rather than relying on explicit programming. This capability allows computers to improve performance based on experience. The power of ML lies in its ability to process vast amounts of data to identify complex relationships, making it applicable across numerous industries.\n\nKey applications span various domains:\n\n**1. Image Recognition and Computer Vision:** ML algorithms are trained on massive image datasets to enable systems to identify objects, faces, or scenes (e.g., self-driving cars recognizing pedestrians).\n**2. Speech Processing:** ML is used to convert spoken language into text (speech-to-text) and to understand the context and intent behind human speech.\n**3. Recommendation Systems:** Platforms like Netflix or Amazon use ML to analyze user behavior and past purchases to predict what items a user is most likely to enjoy next, significantly improving engagement.\n\nThe different *types* of ML dictate how these applications are achieved: **Supervised Learning** uses labeled data (e.g., classifying emails as spam/not spam); **Unsupervised Learning** finds hidden structures in unlabeled data (e.g., grouping similar customers); and **Reinforcement Learning** involves learning optimal actions through trial-and-error interactions with an environment (e.g., training robots to navigate).\n\nThe implication of these applications is a shift toward automated decision-making, personalization, and predictive analytics. For instance, in an online shopping system, ML can analyze user data to predict order processing steps or identify potential payment gateway issues, streamlining complex operations. Ultimately, machine learning allows systems to handle complexity and extract actionable insights from raw data efficiently.",
+      "contexts": [
+        {
+          "text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn and improve\nfrom experience without being explicitly programmed. It focuses on developing computer programs\nthat can access data and use it to learn for themselves.\n\nTypes of Machine Learning:\n1. Supervised Learning: Learning with labeled data\n2. Unsupervised Learning: Finding patterns in unlabeled data\n3. Reinforcement Learning: Learning through rewards and penalties\n\nApplications include image recognition, speech processing, and recommendation systems",
+          "source": "/home/barely_ok/multiRAG/data/text_files/machine_learning.txt",
+          "page": null,
+          "file_type": "txt",
+          "chunk_id": 72,
+          "score": 0.610461950302124
+        },
+        {
+          "text": "Example: Online Shopping System \n(Analysis View)\n\u2022 Identify external entities such as user and \npayment gateway.\n\u2022 Identify major processes such as order \nprocessing.\n\u2022 Identify data stores such as product and order \ndatabases.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 11,
+          "file_type": "pdf",
+          "chunk_id": 11,
+          "score": 1.1778435707092285
+        },
+        {
+          "text": "Why Software Modeling is Needed\n\u2022 Real-world software systems are complex and \ndifficult to understand as a whole.\n\u2022 Modeling helps identify errors, \ninconsistencies, and missing requirements \nearly.\n\u2022 Early modeling reduces development cost and \nrisk.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_B_Software_Architecture.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 2,
+          "score": 1.3831584453582764
+        },
+        {
+          "text": "Need for Analysis Models\n\u2022 Natural language requirements are often \nincomplete, inconsistent, and ambiguous.\n\u2022 Models provide a common language between \nusers, analysts, and architects.\n\u2022 Early modeling reduces development cost by \nidentifying errors early.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_2_DFDs.pdf",
+          "page": 2,
+          "file_type": "pdf",
+          "chunk_id": 33,
+          "score": 1.446303367614746
+        },
+        {
+          "text": "Example: Compiler Architecture\n\u25cfA compiler is a classic example used to explain \nsoftware architecture concepts.\n\u25cfIt consists of components such as scanner, \nparser, semantic analyzer, and code generator.\n\u25cfEach component performs a specific task and \npasses its output to the next component.",
+          "source": "/home/barely_ok/multiRAG/data/pdf/Lecture_1_Software_Architecture.pdf",
+          "page": 18,
+          "file_type": "pdf",
+          "chunk_id": 29,
+          "score": 1.4697612524032593
+        }
+      ],
+      "retrieval_rank": 1,
+      "hit_at_1": true,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "token_f1": 0.05673758865248227,
+      "judge_score": 1.0,
+      "judge_reason": "The predicted answer accurately lists three key applications (image recognition, speech processing, and recommendation systems) which are directly mentioned in the reference answer. It provides a much more comprehensive and detailed explanation of ML applications."
+    }
+  ],
+  "config": {
+    "dataset": "evals/dataset.jsonl",
+    "model": "gemma4:e2b",
+    "top_k": 5,
+    "limit": null,
+    "judge": true,
+    "generated_at": "2026-11-22T07:00:13.019851+00:00"
+  }
+}

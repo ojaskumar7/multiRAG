@@ -30,7 +30,14 @@ class FaissVectorStore:
         emb_pipe = EmbeddingPipeline(model_name=self.embedding_model, chunk_size=self.chunk_size, chunk_overlap=self.chunk_overlap, model=self.model)
         chunks = emb_pipe.chunk_documents(documents)
         embeddings = emb_pipe.embed_chunks(chunks)
-        metadatas = [{"text": chunk.page_content} for chunk in chunks]
+        metadatas = []
+        for chunk_id, chunk in enumerate(chunks):
+            metadata = dict(chunk.metadata or {})
+            source = str(metadata.get("source", ""))
+            metadata["text"] = chunk.page_content
+            metadata["chunk_id"] = chunk_id
+            metadata["file_type"] = metadata.get("file_type") or os.path.splitext(source)[1].lower().lstrip(".")
+            metadatas.append(metadata)
         self.add_embeddings(np.array(embeddings).astype('float32'), metadatas)
         self.save()
         print(f"[INFO] Vector store built and saved to {self.persist_dir}")

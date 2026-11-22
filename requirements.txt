@@ -5,6 +5,7 @@ pymupdf
 pypdf
 unstructured
 openpyxl
+pandas
 msoffcrypto-tool
 langchain-text-splitters
 sentence-transformers

@@ -16,9 +16,21 @@ dependencies = [
     "pypdf>=6.0.0",
     "unstructured>=0.6.7",
     "openpyxl>=3.1.0",
+    "pandas>=2.2.0",
     "msoffcrypto-tool>=6.0.0",
     "sentence-transformers>=5.5.1",
     "chromadb>=1.5.9",
     "numpy>=2.4.6",
     "faiss-cpu>=1.1.4"
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+filterwarnings = [
+    "ignore::pytest.PytestRemovedIn10Warning",
 ]
