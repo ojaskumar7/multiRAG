@@ -24,6 +24,17 @@ class FakeLLM:
         return type("Response", (), {"content": "answer"})()
 
 
+def test_build_prompt_requires_grounded_answer():
+    rag = object.__new__(RAGSearch)
+
+    prompt = rag._build_prompt("What?", "context text")
+
+    assert "only the provided context" in prompt
+    assert "Do not use outside knowledge" in prompt
+    assert "What?" in prompt
+    assert "context text" in prompt
+
+
 def test_search_with_context_casts_numpy_score_to_float():
     rag = object.__new__(RAGSearch)
     rag.vectorstore = FakeVectorStore()

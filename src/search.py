@@ -47,7 +47,14 @@ class RAGSearch:
         print(f"[INFO] Ollama LLM initialized: {self.llm_model}")
 
     def _build_prompt(self, query: str, context: str) -> str:
-        return f"""Provide a detailed, expanded summary (around 200-350 words) for the query: '{query}'.\n\nPlease include key points, brief examples, implications, and any relevant definitions. If the context is limited, still give an in-depth explanation based on the available information.\n\nContext:\n{context}\n\nDetailed Summary:"""
+        return f"""Answer the question using only the provided context. Be concise and factual. If the context does not contain enough information to answer the question, say "The provided documents do not contain enough information to answer this question." Do not use outside knowledge.
+
+Question: {query}
+
+Context:
+{context}
+
+Answer:"""
 
     def search_with_context(self, query: str, top_k: int | None = None) -> dict:
         top_k = self.top_k if top_k is None else top_k
